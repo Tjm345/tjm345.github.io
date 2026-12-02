@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- tk-analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8DS7PBZM2Y"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-8DS7PBZM2Y');
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas&#x27;s Chocolate Cherry Hearts — Thomas's Kitchen</title>
+<meta name="description" content="Little chocolate hearts with a sweet cherry middle — they look like a candy shop made them, but you just use a muffin pan.">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f7f3eb;
+      --paper-deep: #eee6d8;
+      --ink: #282017;
+      --muted: #6d6256;
+      --line: #d9cebe;
+      --card: #fffdf8;
+      --tomato: #b63c24;
+      --tomato-strong: #8d2b19;
+      --mustard: #e2a72e;
+      --sage: #526b4d;
+      --shadow: 0 18px 45px rgba(73, 49, 28, .12);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1f1b17;
+        --paper-deep: #28221c;
+        --ink: #f7efe2;
+        --muted: #c7baa9;
+        --line: #4b4035;
+        --card: #2b251f;
+        --tomato: #ef7456;
+        --tomato-strong: #ff9479;
+        --mustard: #f2bc4e;
+        --sage: #9fbe96;
+        --shadow: 0 18px 45px rgba(0, 0, 0, .32);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, transparent 49.8%, color-mix(in srgb, var(--line) 28%, transparent) 50%, transparent 50.2%) 0 0 / 52px 52px,
+        var(--paper);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.55;
+    }
+    button, input { font: inherit; }
+    a { color: inherit; }
+    img { display: block; width: 100%; }
+
+    .page { max-width: 1180px; margin: 0 auto; padding: 36px 28px 72px; }
+
+    .main-nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .main-nav a {
+      color: var(--tomato-strong);
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: var(--mustard);
+      text-decoration-thickness: 3px;
+      text-underline-offset: 6px;
+    }
+    .main-nav a:hover { color: var(--tomato); }
+    .main-nav a:focus-visible { outline: 3px solid var(--mustard); outline-offset: 5px; }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(310px, .92fr);
+      gap: 48px;
+      align-items: end;
+      min-height: 410px;
+      padding: 40px 0 50px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--tomato);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 3px; background: var(--mustard); }
+    h1, h2, h3 { font-family: "Newsreader", Georgia, serif; line-height: 1.03; margin: 0; }
+    h1 { font-size: clamp(3.35rem, 8.5vw, 7.5rem); max-width: 760px; letter-spacing: -.045em; }
+    .intro-copy { max-width: 430px; padding-bottom: 8px; }
+    .intro-copy p { margin: 0; font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--muted); }
+    .intro-copy strong { color: var(--ink); }
+    .jump {
+      display: inline-flex;
+      margin-top: 24px;
+      color: var(--tomato-strong);
+      font-weight: 700;
+      text-underline-offset: 5px;
+      text-decoration-thickness: 2px;
+    }
+
+    .recipe { padding-top: 56px; }
+    .recipe + .recipe {
+      margin-top: 78px;
+      border-top: 1px solid var(--line);
+      padding-top: 72px;
+    }
+    .recipe-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(290px, .75fr);
+      gap: 30px;
+      align-items: end;
+      margin-bottom: 22px;
+    }
+    .recipe-number { color: var(--tomato); font-weight: 700; font-size: .9rem; margin: 0 0 10px; }
+    h2 { font-size: clamp(2.25rem, 5vw, 4.6rem); letter-spacing: -.035em; max-width: 850px; }
+    .dek { color: var(--muted); font-size: 1.05rem; margin: 12px 0 0; max-width: 690px; }
+
+    .quick-facts {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .fact { padding: 14px 8px 14px 0; }
+    .fact + .fact { border-left: 1px solid var(--line); padding-left: 16px; }
+    .fact span { display: block; color: var(--muted); font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+    .fact strong { display: block; margin-top: 2px; font-size: .95rem; }
+    .quick-facts.four { grid-template-columns: repeat(2, 1fr); }
+    .quick-facts.four .fact:nth-child(3) { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+    .quick-facts.four .fact:nth-child(4) { border-top: 1px solid var(--line); }
+
+    .hero-photo {
+      aspect-ratio: 3 / 1.55;
+      object-fit: cover;
+      border-radius: 3px 3px 30px 3px;
+      box-shadow: var(--shadow);
+    }
+    .photo-caption { margin: 10px 0 0; color: var(--muted); font-size: .82rem; }
+
+    .recipe-body {
+      display: grid;
+      grid-template-columns: minmax(280px, .72fr) minmax(0, 1.28fr);
+      gap: 70px;
+      padding-top: 52px;
+      align-items: start;
+    }
+    .ingredients {
+      position: sticky;
+      top: 22px;
+      background: var(--card);
+      box-shadow: 8px 8px 0 var(--mustard);
+      border: 1px solid var(--line);
+      padding: 30px;
+    }
+    h3 { font-size: 2rem; letter-spacing: -.02em; }
+    .ingredients ul { list-style: none; padding: 0; margin: 22px 0 0; }
+    .ingredients li { padding: 10px 0; border-top: 1px solid var(--line); }
+    .ingredients li:last-child { border-bottom: 1px solid var(--line); }
+    .ingredients li.ingredient-group { padding-top: 18px; border-top: 0; }
+    .ingredients li.ingredient-group:first-child { padding-top: 2px; }
+    .ingredients li.ingredient-group b { color: var(--ink); font-family: "Newsreader", Georgia, serif; font-size: 1.15rem; }
+    .ingredients b { color: var(--tomato-strong); }
+    .help { margin: 20px 0 0; color: var(--muted); font-size: .9rem; }
+
+    .method { padding: 4px 0; }
+    .steps { list-style: none; counter-reset: steps; padding: 0; margin: 24px 0 0; }
+    .steps li {
+      counter-increment: steps;
+      position: relative;
+      padding: 0 0 28px 58px;
+      font-size: 1.02rem;
+    }
+    .steps li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 0;
+      top: -3px;
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--tomato);
+      color: white;
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 650;
+    }
+    .steps li:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      left: 17px;
+      top: 38px;
+      bottom: 4px;
+      width: 1px;
+      background: var(--line);
+    }
+    .steps strong { color: var(--tomato-strong); }
+
+    .notes {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .note { border-top: 4px solid var(--sage); padding-top: 14px; }
+    .note h4 { margin: 0 0 6px; font-size: 1rem; }
+    .note p { margin: 0; color: var(--muted); font-size: .92rem; }
+
+    .copy-row { display: flex; align-items: center; gap: 14px; margin-top: 30px; flex-wrap: wrap; }
+    .copy-button {
+      appearance: none;
+      border: 0;
+      background: var(--ink);
+      color: var(--paper);
+      border-radius: 4px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy-button:hover { background: var(--tomato-strong); color: white; }
+    .copy-button:focus-visible { outline: 3px solid var(--mustard); outline-offset: 3px; }
+    .copy-status { color: var(--sage); min-height: 1.5em; font-size: .9rem; }
+
+    .coming {
+      margin-top: 76px;
+      padding: 34px 0 10px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: 28px;
+      align-items: baseline;
+    }
+    .coming h3 { font-size: clamp(1.7rem, 4vw, 3rem); }
+    .coming p { margin: 0; color: var(--muted); max-width: 430px; }
+
+    @media (max-width: 780px) {
+      .page { padding: 18px 18px 54px; }
+      .main-nav { padding: 4px 0 14px; }
+      .intro { grid-template-columns: 1fr; min-height: auto; gap: 24px; padding: 46px 0 34px; }
+      h1 { font-size: clamp(3.1rem, 17vw, 5.3rem); }
+      .recipe { padding-top: 38px; }
+      .recipe + .recipe { margin-top: 54px; padding-top: 50px; }
+      .recipe-head { grid-template-columns: 1fr; gap: 24px; }
+      .hero-photo { aspect-ratio: 4 / 3; border-radius: 2px 2px 22px 2px; }
+      .recipe-body { grid-template-columns: 1fr; gap: 42px; padding-top: 38px; }
+      .ingredients { position: static; padding: 24px; }
+      .notes { grid-template-columns: 1fr; }
+      .coming { margin-top: 54px; flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (max-width: 400px) {
+      .quick-facts { grid-template-columns: 1fr; }
+      .fact + .fact { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+      .steps li { padding-left: 50px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    @media print {
+      body { background: white; color: black; }
+      .page { max-width: none; padding: 0; }
+      .intro, .hero-photo, .photo-caption, .copy-row, .coming { display: none; }
+      .recipe { padding-top: 0; }
+      .recipe-body { grid-template-columns: .8fr 1.2fr; gap: 36px; padding-top: 24px; }
+      .ingredients { position: static; box-shadow: none; }
+      .steps li { break-inside: avoid; }
+    }
+  
+
+    .topbar { display: flex; justify-content: space-between; align-items: center; padding: 8px 0 0; }
+    .brand { font-family: "Newsreader", Georgia, serif; font-weight: 650; font-size: 1.25rem; text-decoration: none; }
+    .about-body { max-width: 680px; padding: 40px 0 8px; }
+    .about-body p { font-size: 1.1rem; color: var(--muted); margin: 0 0 20px; }
+    .about-body p strong { color: var(--ink); }
+    .about-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 26px 28px; margin-top: 32px; }
+    .about-card h3 { font-size: 1.4rem; margin-bottom: 8px; }
+    .about-card p { margin: 0; }
+    .about-card a { color: var(--tomato-strong); font-weight: 700; }
+    .site-foot { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 32px; color: var(--muted); }
+    .site-foot strong { color: var(--ink); }
+
+
+    .ingredient-check { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+    .ingredient-check input {
+      appearance: none; flex: 0 0 auto; width: 22px; height: 22px; margin-top: 2px;
+      border: 2px solid var(--muted); border-radius: 4px; background: var(--card);
+      display: grid; place-items: center; cursor: pointer;
+    }
+    .ingredient-check input::before {
+      content: ""; width: 9px; height: 5px;
+      border-left: 2px solid white; border-bottom: 2px solid white;
+      transform: rotate(-45deg) scale(0); transition: transform .12s ease;
+    }
+    .ingredient-check input:checked { background: var(--tomato); }
+    .ingredient-check input:checked::before { transform: rotate(-45deg) scale(1); }
+    .ingredient-check input:checked + span { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+    .ingredient-check input:focus-visible { outline: 3px solid var(--mustard); outline-offset: 2px; }
+    .print-button {
+      font: inherit; font-weight: 700; cursor: pointer;
+      background: var(--card); color: var(--tomato-strong);
+      border: 2px solid var(--tomato); border-radius: 999px;
+      padding: 10px 26px; margin-right: 12px;
+    }
+    .print-button:hover { background: var(--tomato); color: #fffdf8; }
+    .jump-link {
+      display: inline-flex; margin-top: 14px;
+      color: var(--tomato-strong); font-weight: 700;
+      text-underline-offset: 5px; text-decoration-thickness: 2px;
+    }
+    .jump-link:hover { color: var(--tomato); }
+    .jump-link:focus-visible { outline: 3px solid var(--mustard); outline-offset: 3px; }
+    .recipe-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 14px 0 0; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+    .recipe-nav a { color: var(--tomato-strong); font-weight: 600; text-decoration: none; }
+    .recipe-nav a:hover { text-decoration: underline; text-decoration-color: var(--mustard); text-decoration-thickness: 2px; }
+    @media print {
+      .topbar, .recipe-nav, .jump-link { display: none; }
+    }
+
+  /* tk-shoplinks */
+  .shop-links { margin-top: 22px; padding: 18px; background: var(--card, #fffdf8); border: 1px solid var(--line, #d9cebe); border-radius: 12px; }
+  .shop-links h4 { margin: 0 0 6px; font-family: "Newsreader", Georgia, serif; font-size: 1.2rem; }
+  .shop-links .shop-note { margin: 0 0 12px; font-size: .85rem; color: var(--muted, #6d6256); }
+  .shop-links a.shop-link { display: inline-block; margin: 0 8px 8px 0; padding: 6px 14px; border-radius: 999px; background: var(--tomato, #b63c24); color: #fff; font-weight: 700; text-decoration: none; font-size: .9rem; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thomas's Chocolate Cherry Hearts",
+  "description": "Little chocolate hearts with a sweet cherry middle \u2014 they look like a candy shop made them, but you just use a muffin pan.",
+  "recipeIngredient": [
+    "1 and a half cups chocolate chips",
+    "half a cup cherry pie filling",
+    "1 spoonful butter",
+    "12 fresh cherries"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Melt the chocolate. Put the chocolate chips and the butter in a microwave-safe bowl. Warm them in the microwave in short bursts, stirring in between, until the chocolate is smooth and shiny."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Make the bottoms. Spoon a little melted chocolate into each cup of a silicone heart mold or a mini muffin pan. Use the back of the spoon to push it up the sides a little."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the cherry middle. Drop a spoonful of cherry pie filling into the middle of each chocolate cup. Try to keep it in the center so the chocolate can cover it."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cover them up. Spoon more melted chocolate over the top of each one until the cherry is covered. Give the pan a gentle tap on the counter to smooth the tops."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chill and pop them out. Stick the pan in the fridge for about 30 minutes, until the chocolate is hard. Pop the hearts out and put a cherry on top of each one if you have them."
+    }
+  ],
+  "prepTime": "PT15M",
+  "cookTime": "PT5M",
+  "recipeYield": "about 12 hearts"
+}
+</script>
+
+  <style>
+    /* Thomas's Kitchen vibe pass: warmer color, bolder accents */
+    :root {
+      --berry: #a83a5c;
+      --pink: #c25e8a;
+      --gold: #b57e1a;
+      --leaf: #4e7a45;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --berry: #e87a9d;
+        --pink: #e89ac0;
+        --gold: #e8b95a;
+        --leaf: #9fbe96;
+      }
+    }
+    .recipe {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 7px solid var(--line);
+      border-radius: 18px;
+      padding: 30px 28px;
+      box-shadow: var(--shadow);
+    }
+    article[data-category="Breakfast"] { border-top-color: var(--tomato); }
+    article[data-category="Lunch"] { border-top-color: var(--sage); }
+    article[data-category="Dinner"] { border-top-color: var(--berry); }
+    article[data-category="Dessert"] { border-top-color: var(--pink); }
+    article[data-category="Snacks & Sides"] { border-top-color: var(--gold); }
+    article[data-category="Breakfast"] .recipe-number { color: var(--tomato); }
+    article[data-category="Lunch"] .recipe-number { color: var(--sage); }
+    article[data-category="Dinner"] .recipe-number { color: var(--berry); }
+    article[data-category="Dessert"] .recipe-number { color: var(--pink); }
+    article[data-category="Snacks & Sides"] .recipe-number { color: var(--gold); }
+    .recipe h2 {
+      text-decoration: underline;
+      text-decoration-color: var(--mustard);
+      text-decoration-thickness: 3px;
+      text-underline-offset: 6px;
+    }
+  </style>
+
+  <style>
+    .color-bar { height: 8px; border-radius: 0 0 10px 10px; background: linear-gradient(90deg, #e63946, #f4a261, #e9c46a, #2a9d8f, #4361ee, #f72585); }
+    article[data-category="Breakfast"] { border-top-color: #e63946; }
+    article[data-category="Lunch"] { border-top-color: #2a9d4f; }
+    article[data-category="Dinner"] { border-top-color: #7b2cbf; }
+    article[data-category="Dessert"] { border-top-color: #f72585; }
+    article[data-category="Snacks & Sides"] { border-top-color: #f4a261; }
+    article[data-category="Breakfast"] .recipe-number { color: #e63946; }
+    article[data-category="Lunch"] .recipe-number { color: #2a9d4f; }
+    article[data-category="Dinner"] .recipe-number { color: #7b2cbf; }
+    article[data-category="Dessert"] .recipe-number { color: #f72585; }
+    article[data-category="Snacks & Sides"] .recipe-number { color: #d97a16; }
+    @media (prefers-color-scheme: dark) {
+      article[data-category="Breakfast"] { border-top-color: #ff6b6b; }
+      article[data-category="Lunch"] { border-top-color: #51cf66; }
+      article[data-category="Dinner"] { border-top-color: #b197fc; }
+      article[data-category="Dessert"] { border-top-color: #ff8fd8; }
+      article[data-category="Snacks & Sides"] { border-top-color: #ffb84d; }
+      article[data-category="Breakfast"] .recipe-number { color: #ff6b6b; }
+      article[data-category="Lunch"] .recipe-number { color: #51cf66; }
+      article[data-category="Dinner"] .recipe-number { color: #b197fc; }
+      article[data-category="Dessert"] .recipe-number { color: #ff8fd8; }
+      article[data-category="Snacks & Sides"] .recipe-number { color: #ffb84d; }
+    }
+  </style>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap');
+    body { font-family: "Nunito", "DM Sans", sans-serif; }
+    h1, h2, h3, .brand-name, .brand-tagline { font-family: "Fredoka", "Newsreader", Georgia, serif; }
+  </style>
+<style>
+
+/* tk-features: scaler, cooking mode, favorites, quick filter */
+.tk-scale-row { margin: 12px 0 4px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.tk-scale-label { font-weight: 700; }
+.tk-scale-btn, .tk-cook-btn, .tk-fav { font: inherit; cursor: pointer; border: 2px solid #d9cebe; background: #fffdf8; color: #282017; border-radius: 999px; padding: 6px 14px; font-weight: 700; }
+.tk-scale-btn[aria-pressed="true"], .tk-fav[aria-pressed="true"] { background: #b63c24; border-color: #b63c24; color: #fff; }
+.tk-cook-btn { margin: 0 0 16px; }
+.tk-cook-btn:hover { background: #b63c24; border-color: #b63c24; color: #fff; }
+.tk-fav { margin-left: 10px; }
+.tk-cook-overlay { position: fixed; inset: 0; z-index: 9999; background: rgba(40,32,23,.72); display: none; align-items: center; justify-content: center; padding: 20px; }
+.tk-cook-panel { background: #f7f3eb; color: #282017; max-width: 680px; width: 100%; border-radius: 18px; padding: 28px 26px; box-shadow: 0 24px 60px rgba(0,0,0,.35); position: relative; }
+.tk-cook-close { position: absolute; top: 12px; right: 14px; font-size: 1.6rem; background: none; border: 0; cursor: pointer; color: #282017; line-height: 1; }
+.tk-cook-count { font-weight: 700; color: #b63c24; margin: 0 0 12px; }
+.tk-cook-step { font-size: clamp(1.4rem, 4vw, 2rem); line-height: 1.4; margin: 0 0 24px; }
+.tk-cook-nav { display: flex; gap: 12px; flex-wrap: wrap; }
+.tk-cook-nav button { font: inherit; cursor: pointer; border: 0; border-radius: 999px; padding: 12px 22px; font-weight: 700; background: #b63c24; color: #fff; }
+.tk-cook-nav button:disabled { opacity: .4; cursor: default; }
+.tk-cook-nav button.tk-cook-done { background: #526b4d; }
+.quick-filter-row { margin: 12px 0 4px; }
+.holiday-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin: 24px 0 40px; }
+.holiday-card { background: var(--card); border: 1px solid var(--line); padding: 18px 20px; }
+.holiday-card a { font-weight: 700; text-decoration: none; }
+.holiday-card a:hover { text-decoration: underline; }
+.holiday-card p { margin: 6px 0 0; color: var(--muted); font-size: .92rem; }
+.site-foot { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); }
+
+</style>
+</head>
+<body>
+  <div class="color-bar"></div>
+<div class="page">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Thomas's Recipes</a>
+    <a class="jump" href="../index.html#chocolate-cherry-hearts">&larr; Back to all recipes</a>
+  </div>
+  <nav class="recipe-nav" aria-label="Main pages"><a href="../index.html">Recipes</a><a href="../start-here.html">Start here</a><a href="../cookbook.html">Cookbook</a><a href="../about.html">About</a><a href="../blog.html">Blog</a><a href="../photos.html">Photos</a><a href="../videos.html">Videos</a><a href="../tips.html">Tips</a>
+        <a href="../tools.html">Tools</a><a href="../faq.html">FAQ</a><a href="../chat.html">Chat</a><a href="../holidays.html">Holidays</a><a href="../favorites.html">Favorites</a><a href="../plant-based.html">Plant-Based</a><a href="../christmas.html">Christmas</a><a href="../app.html">App</a><a href="../valentines.html">Valentine's</a><a href="../five-ingredients.html">5 Ingredients</a><a href="../newest.html">Newest</a></nav>
+  <article class="recipe" data-category="Dessert" id="chocolate-cherry-hearts">
+
+      <header class="recipe-head"><div><p class="recipe-number">Recipe 333 &#183; Dessert</p><h2>Thomas&#x27;s Chocolate Cherry Hearts</h2><p class="dek">Little chocolate hearts with a sweet cherry middle — they look like a candy shop made them, but you just use a muffin pan.</p>
+          <a class="jump-link" href="#chocolate-cherry-hearts-ingredients">Jump to recipe ↓</a></div><div class="quick-facts four has-nutrition" aria-label="Recipe details"><div class="fact"><span>Prep</span><strong>15 minutes</strong></div><div class="fact"><span>Cook</span><strong>5 minutes</strong></div><div class="fact"><span>Serves</span><strong>12 servings</strong></div><div class="fact nutrition-fact"><span>Nutrition</span><strong>about 130 cal &#183; 1g protein per heart</strong></div></div></header>
+      <img class="hero-photo" src="data:image/jpeg;base64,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" alt="Chocolate cherry hearts: small heart-shaped dark chocolate treats with cherry filling, with fresh cherries beside them, on a white plate" />
+      <p class="photo-caption">Little chocolate hearts with a sweet cherry middle — they look like a candy shop made them, but you just use a muffin pan.</p>
+      <div class="recipe-video" data-video-url=""></div>
+      <div class="recipe-body"><aside class="ingredients" id="chocolate-cherry-hearts-ingredients"><h3>What you need</h3><ul><li><b>1 and a half cups</b> chocolate chips <small>(dark or semi-sweet)</small></li><li><b>half a cup</b> cherry pie filling <small>(from a can)</small></li><li><b>1 spoonful</b> butter</li><li><b>12</b> fresh cherries <small>(for the tops, if you have them)</small></li></ul><div class="shop-links"><h4>Shop this recipe's ingredients</h4><p class="shop-note">As an Amazon Associate, Thomas's Kitchen earns from qualifying purchases, at no extra cost to you.</p><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/02KWLAqY?tag=thomasskitche-20">Salted butter</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/01IGr8t9?tag=thomasskitche-20">Granulated sugar</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/079I4K3h?tag=thomasskitche-20">Brown sugar</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/0dV23TAG?tag=thomasskitche-20">Eggs</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/07E6IGCH?tag=thomasskitche-20">Vanilla extract</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/0eHLHC7T?tag=thomasskitche-20">All-purpose flour</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/03OOfP2K?tag=thomasskitche-20">Baking soda</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/00AUGAwc?tag=thomasskitche-20">Salt</a></div><p class="help"><strong>Also grab:</strong> a microwave-safe bowl, a spoon, and a heart-shaped silicone mold or a mini muffin pan</p></aside>
+        <section class="method" aria-labelledby="chocolate-cherry-hearts-method"><h3 id="chocolate-cherry-hearts-method">How to make it</h3><ol class="steps"><li><strong>Melt the chocolate.</strong> Put the chocolate chips and the butter in a microwave-safe bowl. Warm them in the microwave in short bursts, stirring in between, until the chocolate is smooth and shiny.</li><li><strong>Make the bottoms.</strong> Spoon a little melted chocolate into each cup of a silicone heart mold or a mini muffin pan. Use the back of the spoon to push it up the sides a little.</li><li><strong>Add the cherry middle.</strong> Drop a spoonful of cherry pie filling into the middle of each chocolate cup. Try to keep it in the center so the chocolate can cover it.</li><li><strong>Cover them up.</strong> Spoon more melted chocolate over the top of each one until the cherry is covered. Give the pan a gentle tap on the counter to smooth the tops.</li><li><strong>Chill and pop them out.</strong> Stick the pan in the fridge for about 30 minutes, until the chocolate is hard. Pop the hearts out and put a cherry on top of each one if you have them.</li></ol><div class="copy-row"><button class="print-button" type="button">Print recipe</button><button class="copy-button" type="button">Copy recipe</button><span class="copy-status" role="status" aria-live="polite"></span></div></section></div>
+    
+  </article>
+  <p style="margin-top: 40px;"><a class="jump" href="../index.html#chocolate-cherry-hearts">&larr; Back to all recipes</a></p>
+  <footer class="site-foot">
+    <p><strong>More from my kitchen soon.</strong><br>I'm adding every new recipe I make, one good dish at a time. &mdash; Thomas</p>
+  </footer>
+</div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.ingredients li:not(.ingredient-group)').forEach(function (item) {
+        var ingredientText = item.textContent.trim().replace(/\s+/g, ' ');
+        var label = document.createElement('label');
+        var checkbox = document.createElement('input');
+        var text = document.createElement('span');
+        label.className = 'ingredient-check';
+        checkbox.type = 'checkbox';
+        checkbox.setAttribute('aria-label', 'Check off ' + ingredientText);
+        while (item.firstChild) text.appendChild(item.firstChild);
+        label.appendChild(checkbox);
+        label.appendChild(text);
+        item.appendChild(label);
+      });
+      document.querySelectorAll('.print-button').forEach(function (btn) {
+        btn.addEventListener('click', function () { window.print(); });
+      });
+      document.querySelectorAll('.copy-button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var article = btn.closest('article') || document;
+          var title = article.querySelector('h2') ? article.querySelector('h2').textContent.trim() : '';
+          var ings = [];
+          article.querySelectorAll('.ingredients li').forEach(function (li) { ings.push('- ' + li.textContent.trim().replace(/\s+/g, ' ')); });
+          var steps = [];
+          article.querySelectorAll('.steps li').forEach(function (li, i) { steps.push((i + 1) + '. ' + li.textContent.trim().replace(/\s+/g, ' ')); });
+          var text = title + '\n\nIngredients:\n' + ings.join('\n') + '\n\nHow to make it:\n' + steps.join('\n');
+          var status = article.querySelector('.copy-status');
+          function done() { if (status) status.textContent = 'Copied!'; }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done).catch(function () {});
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = text; document.body.appendChild(ta); ta.select();
+            try { document.execCommand('copy'); done(); } catch (e) {}
+            document.body.removeChild(ta);
+          }
+        });
+      });
+    })();
+  </script>
+
+<script>
+
+/* tk-features */
+(function () {
+  var FRAC = {'\u00BD': 0.5, '\u00BC': 0.25, '\u00BE': 0.75, '\u2153': 1 / 3, '\u2154': 2 / 3, '\u215B': 0.125, '\u215C': 0.375, '\u215D': 0.625, '\u215E': 0.875};
+  var AMT_RE = /^(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|([\u00BD\u00BC\u00BE\u2153\u2154\u215B\u215C\u215D\u215E])|(\d+(?:\.\d+)?))/;
+  function parseOne(s) {
+    var m = s.match(AMT_RE);
+    if (!m) return null;
+    if (m[1]) return { v: parseInt(m[1], 10) + parseInt(m[2], 10) / parseInt(m[3], 10), len: m[0].length };
+    if (m[4]) return { v: parseInt(m[4], 10) / parseInt(m[5], 10), len: m[0].length };
+    if (m[6]) return { v: FRAC[m[6]], len: m[0].length };
+    return { v: parseFloat(m[7]), len: m[0].length };
+  }
+  function splitAmount(text) {
+    var pre = '';
+    var t = text;
+    var pm = t.match(/^\s*(about\s+)/i);
+    if (pm) { pre = pm[1]; t = t.slice(pm[0].length); }
+    var first = parseOne(t);
+    if (!first) return null;
+    var values = [first.v];
+    var rest = t.slice(first.len);
+    var rm = rest.match(/^\s*[\u2013-]\s*/);
+    if (rm) {
+      var rest2 = rest.slice(rm[0].length);
+      var second = parseOne(rest2);
+      if (second) { values.push(second.v); rest = rest2.slice(second.len); }
+    }
+    return { prefix: pre, values: values, rest: rest };
+  }
+  function fmtAmount(v) {
+    if (v <= 0) return '0';
+    var whole = Math.floor(v + 1e-9);
+    var frac = v - whole;
+    var fstr = '';
+    if (Math.abs(frac - 1 / 3) < 0.04) fstr = '\u2153';
+    else if (Math.abs(frac - 2 / 3) < 0.04) fstr = '\u2154';
+    else {
+      var e = Math.round(frac * 8) / 8;
+      if (e >= 1) { whole += 1; e = 0; }
+      var map = { 0: '', 0.125: '\u215B', 0.25: '\u00BC', 0.375: '\u215C', 0.5: '\u00BD', 0.625: '\u215D', 0.75: '\u00BE', 0.875: '\u215E' };
+      fstr = map[e] || '';
+    }
+    if (!fstr) return String(whole);
+    if (whole === 0) return fstr;
+    return whole + ' ' + fstr;
+  }
+  var UNITS = ['pound', 'cup', 'tablespoon', 'teaspoon', 'ounce', 'quart', 'pint', 'egg', 'slice', 'can', 'package', 'clove', 'piece', 'serving'];
+  var NOUNS = ['egg', 'onion', 'banana', 'potato', 'apple', 'carrot', 'pepper', 'tomato', 'avocado', 'lemon', 'lime', 'cucumber', 'zucchini', 'mushroom', 'peach', 'pear', 'orange', 'breast', 'thigh', 'mango'];
+  var ES = { 'potato': 'potatoes', 'tomato': 'tomatoes', 'mango': 'mangoes', 'peach': 'peaches' };
+  function pluralOf(base) { return ES[base] || base + 's'; }
+  function fixUnit(rest, value) {
+    var m = rest.match(/^(\s+)([A-Za-z]+)(.*)$/);
+    if (!m) return rest;
+    var word = m[2].toLowerCase();
+    var base = null;
+    for (var i = 0; i < UNITS.length; i++) {
+      if (word === UNITS[i] || word === pluralOf(UNITS[i])) { base = UNITS[i]; break; }
+    }
+    if (!base) {
+      for (var k = 0; k < NOUNS.length; k++) {
+        if (word === NOUNS[k] || word === pluralOf(NOUNS[k])) { base = NOUNS[k]; break; }
+      }
+    }
+    if (base) {
+      var want = (value > 1) ? pluralOf(base) : base;
+      return m[1] + want + m[3];
+    }
+    var m2 = rest.match(/^(\s+)([A-Za-z]+)(\s+)([A-Za-z]+)(.*)$/);
+    if (m2) {
+      var noun = m2[4].toLowerCase();
+      var nbase = null;
+      for (var j = 0; j < NOUNS.length; j++) {
+        if (noun === NOUNS[j] || noun === pluralOf(NOUNS[j])) { nbase = NOUNS[j]; break; }
+      }
+      if (nbase) {
+        var wantN = (value > 1) ? pluralOf(nbase) : nbase;
+        return m2[1] + m2[2] + m2[3] + wantN + m2[5];
+      }
+    }
+    return rest;
+  }
+  function scaleText(el, factor) {
+    var orig = el.getAttribute('data-tk-orig');
+    if (orig === null) { orig = el.textContent; el.setAttribute('data-tk-orig', orig); }
+    if (factor === 1) { el.textContent = orig; return; }
+    var parsed = splitAmount(orig);
+    if (!parsed) return;
+    var scaled = parsed.values.map(function (v) { return fmtAmount(v * factor); }).join('\u2013');
+    var rest = parsed.rest;
+    if (parsed.values.length === 1) rest = fixUnit(rest, parsed.values[0] * factor);
+    el.textContent = parsed.prefix + scaled + rest;
+  }
+
+  var articles = Array.prototype.slice.call(document.querySelectorAll('article.recipe'));
+
+  /* ---------- scaler + cooking mode + favorites, per recipe ---------- */
+  articles.forEach(function (article) {
+    var ing = article.querySelector('.ingredients');
+    if (ing) {
+      var h3 = ing.querySelector('h3');
+      var row = document.createElement('div');
+      row.className = 'tk-scale-row';
+      var label = document.createElement('span');
+      label.className = 'tk-scale-label';
+      label.textContent = 'Make: ';
+      row.appendChild(label);
+      [['\u00BD\u00D7', 0.5], ['1\u00D7', 1], ['2\u00D7', 2]].forEach(function (pair) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'tk-scale-btn';
+        b.textContent = pair[0];
+        b.setAttribute('aria-pressed', pair[1] === 1 ? 'true' : 'false');
+        b.addEventListener('click', function () {
+          row.querySelectorAll('.tk-scale-btn').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          var factor = pair[1];
+          article.querySelectorAll('.ingredients li:not(.ingredient-group) b').forEach(function (el) { scaleText(el, factor); });
+          article.querySelectorAll('.quick-facts .fact').forEach(function (fact) {
+            var sp = fact.querySelector('span');
+            if (sp && (sp.textContent.trim() === 'Serves' || sp.textContent.trim() === 'Makes')) {
+              var strong = fact.querySelector('strong');
+              if (strong) scaleText(strong, factor);
+            }
+          });
+        });
+        row.appendChild(b);
+      });
+      if (h3) h3.parentNode.insertBefore(row, h3.nextSibling);
+      else ing.insertBefore(row, ing.firstChild);
+    }
+
+    var method = article.querySelector('.method');
+    var stepsList = method ? method.querySelector('.steps') : null;
+    if (method && stepsList) {
+      var cookBtn = document.createElement('button');
+      cookBtn.type = 'button';
+      cookBtn.className = 'tk-cook-btn';
+      cookBtn.textContent = 'Cooking mode';
+      cookBtn.addEventListener('click', function () { openCooking(article); });
+      method.insertBefore(cookBtn, stepsList);
+    }
+
+    var jump = article.querySelector('.jump-link');
+    var slug = article.id || '';
+    if (jump && slug) {
+      var fav = document.createElement('button');
+      fav.type = 'button';
+      fav.className = 'tk-fav';
+      fav.setAttribute('data-slug', slug);
+      var renderFav = function () {
+        var saved = loadFavs().indexOf(slug) !== -1;
+        fav.textContent = saved ? '\u2665 Saved' : '\u2661 Save';
+        fav.setAttribute('aria-pressed', String(saved));
+      };
+      fav.addEventListener('click', function () {
+        var f = loadFavs();
+        var i = f.indexOf(slug);
+        if (i === -1) f.push(slug); else f.splice(i, 1);
+        saveFavs(f);
+        renderFav();
+      });
+      renderFav();
+      jump.parentNode.insertBefore(fav, jump.nextSibling);
+    }
+  });
+
+  /* ---------- favorites storage ---------- */
+  function loadFavs() {
+    try { return JSON.parse(localStorage.getItem('tk-favorites') || '[]'); } catch (e) { return []; }
+  }
+  function saveFavs(f) {
+    try { localStorage.setItem('tk-favorites', JSON.stringify(f)); } catch (e) {}
+  }
+
+  /* ---------- cooking mode overlay ---------- */
+  var overlay = document.createElement('div');
+  overlay.className = 'tk-cook-overlay';
+  var panel = document.createElement('div');
+  panel.className = 'tk-cook-panel';
+  var closeBtn = document.createElement('button');
+  closeBtn.type = 'button';
+  closeBtn.className = 'tk-cook-close';
+  closeBtn.setAttribute('aria-label', 'Close cooking mode');
+  closeBtn.textContent = '\u00D7';
+  var countEl = document.createElement('p');
+  countEl.className = 'tk-cook-count';
+  var stepEl = document.createElement('p');
+  stepEl.className = 'tk-cook-step';
+  var nav = document.createElement('div');
+  nav.className = 'tk-cook-nav';
+  var prevBtn = document.createElement('button');
+  prevBtn.type = 'button';
+  prevBtn.textContent = '\u2190 Back';
+  var nextBtn = document.createElement('button');
+  nextBtn.type = 'button';
+  var doneBtn = document.createElement('button');
+  doneBtn.type = 'button';
+  doneBtn.className = 'tk-cook-done';
+  doneBtn.textContent = 'Done';
+  nav.appendChild(prevBtn);
+  nav.appendChild(nextBtn);
+  nav.appendChild(doneBtn);
+  panel.appendChild(closeBtn);
+  panel.appendChild(countEl);
+  panel.appendChild(stepEl);
+  panel.appendChild(nav);
+  overlay.appendChild(panel);
+  document.body.appendChild(overlay);
+
+  var cookSteps = [];
+  var cookIndex = 0;
+  function renderCook() {
+    countEl.textContent = 'Step ' + (cookIndex + 1) + ' of ' + cookSteps.length;
+    stepEl.textContent = cookSteps[cookIndex];
+    prevBtn.disabled = cookIndex === 0;
+    nextBtn.textContent = cookIndex === cookSteps.length - 1 ? 'Done \u2713' : 'Next \u2192';
+  }
+  function closeCooking() { overlay.style.display = 'none'; }
+  function openCooking(article) {
+    var items = article.querySelectorAll('.steps li');
+    if (!items.length) return;
+    cookSteps = Array.prototype.slice.call(items).map(function (li) { return li.textContent.trim().replace(/\s+/g, ' '); });
+    cookIndex = 0;
+    renderCook();
+    overlay.style.display = 'flex';
+  }
+  prevBtn.addEventListener('click', function () { if (cookIndex > 0) { cookIndex -= 1; renderCook(); } });
+  nextBtn.addEventListener('click', function () {
+    if (cookIndex < cookSteps.length - 1) { cookIndex += 1; renderCook(); }
+    else closeCooking();
+  });
+  doneBtn.addEventListener('click', closeCooking);
+  closeBtn.addEventListener('click', closeCooking);
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) closeCooking(); });
+  document.addEventListener('keydown', function (e) {
+    if (overlay.style.display !== 'flex') return;
+    if (e.key === 'Escape') closeCooking();
+    else if (e.key === 'ArrowRight') nextBtn.click();
+    else if (e.key === 'ArrowLeft') prevBtn.click();
+  });
+  window.addEventListener('beforeprint', closeCooking);
+})();
+
+</script>
+<!-- tk-timer v1 -->
+<style>
+.tk-timer{position:fixed;right:16px;bottom:76px;z-index:9999;background:#fffdf8;color:#282017;border:2px solid var(--mustard,#e2a72e);border-radius:16px;padding:10px 12px;font:inherit;box-shadow:0 8px 24px rgba(0,0,0,.25);text-align:center;min-width:176px}
+.tk-timer-title{font-weight:700;font-size:.85rem;margin:0 0 6px;color:var(--tomato,#b63c24)}
+.tk-timer-display{font-size:1.6rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1;margin:0 0 8px}
+.tk-timer-row{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:0 0 6px}
+.tk-timer-row:last-of-type{margin-bottom:0}
+.tk-timer button{font:inherit;cursor:pointer;border:2px solid #d9cebe;background:#fffdf8;color:#282017;border-radius:999px;padding:4px 11px;font-weight:700;font-size:.85rem}
+.tk-timer button:hover{background:#b63c24;border-color:#b63c24;color:#fff}
+.tk-timer-msg{display:none;font-weight:700;color:#b63c24;margin:8px 0 0;animation:tkblink 1s steps(2,start) infinite}
+@keyframes tkblink{to{visibility:hidden}}
+</style>
+<div class="tk-timer" id="tk-timer">
+<p class="tk-timer-title">&#9201; Kitchen timer</p>
+<p class="tk-timer-display" id="tk-timer-display">00:00</p>
+<div class="tk-timer-row">
+<button type="button" data-tk-min="5">5 min</button>
+<button type="button" data-tk-min="10">10 min</button>
+<button type="button" data-tk-min="15">15 min</button>
+<button type="button" data-tk-min="20">20 min</button>
+</div>
+<div class="tk-timer-row">
+<button type="button" id="tk-timer-toggle">Start</button>
+<button type="button" id="tk-timer-reset">Reset</button>
+</div>
+<p class="tk-timer-msg" id="tk-timer-msg">Time's up!</p>
+</div>
+<script>
+(function(){
+var display=document.getElementById('tk-timer-display'),
+toggle=document.getElementById('tk-timer-toggle'),
+reset=document.getElementById('tk-timer-reset'),
+msg=document.getElementById('tk-timer-msg'),
+box=document.getElementById('tk-timer'),
+remaining=0,endAt=0,timerId=null,running=false,actx=null;
+function fmt(s){var m=Math.floor(s/60),r=s%60;return (m<10?'0':'')+m+':'+(r<10?'0':'')+r;}
+function show(){display.textContent=fmt(remaining);}
+function beep(){
+  try{
+    if(!actx) actx=new (window.AudioContext||window.webkitAudioContext)();
+    if(actx.state==='suspended') actx.resume();
+    var t=actx.currentTime;
+    for(var k=0;k<3;k++){
+      var o=actx.createOscillator(),g=actx.createGain();
+      o.type='sine';o.frequency.value=880;
+      g.gain.setValueAtTime(0.0001,t+k*0.35);
+      g.gain.exponentialRampToValueAtTime(0.25,t+k*0.35+0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001,t+k*0.35+0.25);
+      o.connect(g);g.connect(actx.destination);
+      o.start(t+k*0.35);o.stop(t+k*0.35+0.3);
+    }
+  }catch(e){}
+}
+function stopTick(){if(timerId){clearInterval(timerId);timerId=null;}running=false;toggle.textContent='Start';}
+function finish(){remaining=0;show();stopTick();msg.style.display='block';beep();}
+function tick(){
+  remaining=Math.max(0,Math.round((endAt-Date.now())/1000));
+  show();
+  if(remaining<=0) finish();
+}
+toggle.addEventListener('click',function(){
+  if(running){stopTick();return;}
+  if(remaining<=0) return;
+  msg.style.display='none';
+  endAt=Date.now()+remaining*1000;
+  running=true;toggle.textContent='Pause';
+  timerId=setInterval(tick,250);
+});
+reset.addEventListener('click',function(){stopTick();remaining=0;show();msg.style.display='none';});
+box.addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('[data-tk-min]'):null;
+  if(!b) return;
+  stopTick();remaining=parseInt(b.getAttribute('data-tk-min'),10)*60;show();msg.style.display='none';
+});
+show();
+})();
+</script>
+<!-- tk-grocery v1 -->
+<style>
+.tk-grocery-overlay{position:fixed;inset:0;z-index:10000;background:rgba(20,14,8,.55);display:flex;align-items:center;justify-content:center;padding:18px}
+.tk-grocery-overlay[hidden]{display:none}
+.tk-grocery-panel{background:#fffdf8;color:#282017;border:2px solid var(--mustard,#e2a72e);border-radius:16px;box-shadow:0 18px 45px rgba(0,0,0,.35);max-width:480px;width:100%;max-height:85vh;overflow:auto;padding:20px 22px;font:inherit}
+.tk-grocery-panel h3{margin:0 0 4px;font-size:1.25rem;color:var(--tomato,#b63c24)}
+.tk-grocery-panel .tk-grocery-sub{margin:0 0 10px;color:#6d6256;font-size:.92rem}
+.tk-grocery-panel ul{list-style:none;margin:0;padding:0}
+.tk-grocery-panel li{padding:8px 0;border-top:1px solid #d9cebe}
+.tk-grocery-panel li:first-child{border-top:0}
+.tk-grocery-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.tk-grocery-row button{font:inherit;cursor:pointer;border:2px solid #d9cebe;background:#fffdf8;color:#282017;border-radius:999px;padding:6px 14px;font-weight:700;font-size:.9rem}
+.tk-grocery-row button:hover{background:#b63c24;border-color:#b63c24;color:#fff}
+.tk-grocery-status{margin:10px 0 0;font-weight:700;color:#b63c24;min-height:1.2em}
+</style>
+<div class="tk-grocery-overlay" id="tk-grocery-overlay" hidden>
+<div class="tk-grocery-panel" role="dialog" aria-modal="true" aria-labelledby="tk-grocery-title">
+<h3 id="tk-grocery-title">Shopping list</h3>
+<p class="tk-grocery-sub" id="tk-grocery-sub"></p>
+<ul id="tk-grocery-list"></ul>
+<div class="tk-grocery-row">
+<button type="button" id="tk-grocery-copy">Copy list</button>
+<button type="button" id="tk-grocery-print">Print list</button>
+<button type="button" id="tk-grocery-close">Close</button>
+</div>
+<p class="tk-grocery-status" id="tk-grocery-status" role="status" aria-live="polite"></p>
+</div>
+</div>
+<script>
+(function(){
+var row=document.querySelector('.copy-row');
+var overlay=document.getElementById('tk-grocery-overlay');
+if(!row||!overlay) return;
+var listEl=document.getElementById('tk-grocery-list'),
+sub=document.getElementById('tk-grocery-sub'),
+status=document.getElementById('tk-grocery-status'),
+items=[];
+function recipeTitle(){
+  var h=document.querySelector('article h2')||document.querySelector('h2');
+  return h?h.textContent.trim():'Recipe';
+}
+function collect(){
+  items=[];
+  document.querySelectorAll('.ingredients li:not(.ingredient-group)').forEach(function(li){
+    var t=li.textContent.trim().replace(/\s+/g,' ');
+    if(t) items.push(t);
+  });
+  return items;
+}
+var btn=document.createElement('button');
+btn.type='button';
+btn.className='print-button';
+btn.textContent='\uD83D\uDED2 Shopping list';
+btn.addEventListener('click',function(){
+  collect();
+  document.getElementById('tk-grocery-title').textContent='Shopping list';
+  sub.textContent=recipeTitle()+' \u2014 '+items.length+' things to grab.';
+  listEl.innerHTML='';
+  items.forEach(function(t){
+    var li=document.createElement('li');
+    li.textContent='\u2610 '+t;
+    listEl.appendChild(li);
+  });
+  status.textContent='';
+  overlay.hidden=false;
+});
+row.insertBefore(btn,row.querySelector('.copy-status'));
+function close(){overlay.hidden=true;}
+document.getElementById('tk-grocery-close').addEventListener('click',close);
+overlay.addEventListener('click',function(e){if(e.target===overlay) close();});
+document.getElementById('tk-grocery-copy').addEventListener('click',function(){
+  var text='Shopping list \u2014 '+recipeTitle()+'\n\n'+items.map(function(t){return '- '+t;}).join('\n');
+  function done(){status.textContent='Copied! Paste it anywhere.';}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,function(){fallback();});
+  } else { fallback(); }
+  function fallback(){
+    var ta=document.createElement('textarea');
+    ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done();}
+    catch(e){status.textContent='Copy did not work \u2014 you can still print the list.';}
+    document.body.removeChild(ta);
+  }
+});
+document.getElementById('tk-grocery-print').addEventListener('click',function(){
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  var w=window.open('','_blank');
+  if(!w){status.textContent='Print window was blocked \u2014 you can still copy the list.';return;}
+  var lis=items.map(function(t){return '<li style="padding:6px 0;border-bottom:1px solid #ccc">\u2610 '+esc(t)+'</li>';}).join('');
+  w.document.write('<!DOCTYPE html><html><head><title>Shopping list</title></head><body style="font-family:Georgia,serif;max-width:560px;margin:24px auto;padding:0 16px"><h1 style="font-size:1.4rem">Shopping list</h1><p>'+esc(recipeTitle())+'</p><ul style="list-style:none;padding:0">'+lis+'</ul></body></html>');
+  w.document.close();
+  w.focus();
+  w.print();
+});
+})();
+</script>
+<!-- tk-music v2 -->
+<style>.tk-music-btn{position:fixed;right:16px;bottom:16px;z-index:9999;background:var(--tomato,#b63c24);color:#fff;border:2px solid var(--mustard,#e2a72e);border-radius:999px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.25)}.tk-music-btn:focus-visible{outline:3px solid var(--mustard,#e2a72e);outline-offset:3px}</style>
+<button type="button" class="tk-music-btn" id="tk-music-btn" aria-pressed="false">&#9835; Play music</button>
+<audio id="tk-music-audio" preload="none"></audio>
+<script>(function(){var b=document.getElementById('tk-music-btn'),a=document.getElementById('tk-music-audio');var tracks=['../music/gentle.mp3','../music/gentle2.mp3','../music/gentle3.mp3','../music/gentle4.mp3','../music/gentle5.mp3','../music/gentle6.mp3','../music/gentle7.mp3','../music/gentle8.mp3','../music/gentle9.mp3','../music/gentle10.mp3','../music/gentle11.mp3','../music/gentle12.mp3','../music/gentle13.mp3','../music/gentle14.mp3','../music/gentle15.mp3','../music/gentle16.mp3','../music/gentle17.mp3','../music/gentle18.mp3','../music/gentle19.mp3','../music/gentle20.mp3','../music/gentle21.mp3','../music/gentle22.mp3','../music/gentle23.mp3','../music/gentle24.mp3','../music/gentle25.mp3','../music/gentle26.mp3','../music/gentle27.mp3','../music/gentle28.mp3','../music/gentle29.mp3','../music/gentle30.mp3','../music/gentle31.mp3','../music/gentle32.mp3','../music/gentle33.mp3','../music/gentle34.mp3','../music/gentle35.mp3','../music/gentle36.mp3','../music/gentle37.mp3','../music/gentle38.mp3','../music/gentle39.mp3','../music/gentle40.mp3','../music/gentle41.mp3','../music/gentle42.mp3','../music/gentle43.mp3','../music/gentle44.mp3','../music/gentle45.mp3','../music/gentle46.mp3','../music/gentle47.mp3','../music/gentle48.mp3','../music/gentle49.mp3','../music/gentle50.mp3'];var i=0;a.volume=0.4;a.src=tracks[0];a.addEventListener('ended',function(){i=(i+1)%tracks.length;a.src=tracks[i];a.play();});b.addEventListener('click',function(){if(a.paused){a.play();b.innerHTML='&#10073;&#10073; Pause music';b.setAttribute('aria-pressed','true');}else{a.pause();b.innerHTML='&#9835; Play music';b.setAttribute('aria-pressed','false');}});})();</script>
+</body>
+</html>
