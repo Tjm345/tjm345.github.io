@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- tk-analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8DS7PBZM2Y"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-8DS7PBZM2Y');
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas&#x27;s Heart-Shaped Pizza — Thomas's Kitchen</title>
+<meta name="description" content="A whole pizza shaped like a heart — cheesy, easy, and fun to make for someone you like.">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f7f3eb;
+      --paper-deep: #eee6d8;
+      --ink: #282017;
+      --muted: #6d6256;
+      --line: #d9cebe;
+      --card: #fffdf8;
+      --tomato: #b63c24;
+      --tomato-strong: #8d2b19;
+      --mustard: #e2a72e;
+      --sage: #526b4d;
+      --shadow: 0 18px 45px rgba(73, 49, 28, .12);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1f1b17;
+        --paper-deep: #28221c;
+        --ink: #f7efe2;
+        --muted: #c7baa9;
+        --line: #4b4035;
+        --card: #2b251f;
+        --tomato: #ef7456;
+        --tomato-strong: #ff9479;
+        --mustard: #f2bc4e;
+        --sage: #9fbe96;
+        --shadow: 0 18px 45px rgba(0, 0, 0, .32);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, transparent 49.8%, color-mix(in srgb, var(--line) 28%, transparent) 50%, transparent 50.2%) 0 0 / 52px 52px,
+        var(--paper);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.55;
+    }
+    button, input { font: inherit; }
+    a { color: inherit; }
+    img { display: block; width: 100%; }
+
+    .page { max-width: 1180px; margin: 0 auto; padding: 36px 28px 72px; }
+
+    .main-nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .main-nav a {
+      color: var(--tomato-strong);
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: var(--mustard);
+      text-decoration-thickness: 3px;
+      text-underline-offset: 6px;
+    }
+    .main-nav a:hover { color: var(--tomato); }
+    .main-nav a:focus-visible { outline: 3px solid var(--mustard); outline-offset: 5px; }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(310px, .92fr);
+      gap: 48px;
+      align-items: end;
+      min-height: 410px;
+      padding: 40px 0 50px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--tomato);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 3px; background: var(--mustard); }
+    h1, h2, h3 { font-family: "Newsreader", Georgia, serif; line-height: 1.03; margin: 0; }
+    h1 { font-size: clamp(3.35rem, 8.5vw, 7.5rem); max-width: 760px; letter-spacing: -.045em; }
+    .intro-copy { max-width: 430px; padding-bottom: 8px; }
+    .intro-copy p { margin: 0; font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--muted); }
+    .intro-copy strong { color: var(--ink); }
+    .jump {
+      display: inline-flex;
+      margin-top: 24px;
+      color: var(--tomato-strong);
+      font-weight: 700;
+      text-underline-offset: 5px;
+      text-decoration-thickness: 2px;
+    }
+
+    .recipe { padding-top: 56px; }
+    .recipe + .recipe {
+      margin-top: 78px;
+      border-top: 1px solid var(--line);
+      padding-top: 72px;
+    }
+    .recipe-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(290px, .75fr);
+      gap: 30px;
+      align-items: end;
+      margin-bottom: 22px;
+    }
+    .recipe-number { color: var(--tomato); font-weight: 700; font-size: .9rem; margin: 0 0 10px; }
+    h2 { font-size: clamp(2.25rem, 5vw, 4.6rem); letter-spacing: -.035em; max-width: 850px; }
+    .dek { color: var(--muted); font-size: 1.05rem; margin: 12px 0 0; max-width: 690px; }
+
+    .quick-facts {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .fact { padding: 14px 8px 14px 0; }
+    .fact + .fact { border-left: 1px solid var(--line); padding-left: 16px; }
+    .fact span { display: block; color: var(--muted); font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+    .fact strong { display: block; margin-top: 2px; font-size: .95rem; }
+    .quick-facts.four { grid-template-columns: repeat(2, 1fr); }
+    .quick-facts.four .fact:nth-child(3) { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+    .quick-facts.four .fact:nth-child(4) { border-top: 1px solid var(--line); }
+
+    .hero-photo {
+      aspect-ratio: 3 / 1.55;
+      object-fit: cover;
+      border-radius: 3px 3px 30px 3px;
+      box-shadow: var(--shadow);
+    }
+    .photo-caption { margin: 10px 0 0; color: var(--muted); font-size: .82rem; }
+
+    .recipe-body {
+      display: grid;
+      grid-template-columns: minmax(280px, .72fr) minmax(0, 1.28fr);
+      gap: 70px;
+      padding-top: 52px;
+      align-items: start;
+    }
+    .ingredients {
+      position: sticky;
+      top: 22px;
+      background: var(--card);
+      box-shadow: 8px 8px 0 var(--mustard);
+      border: 1px solid var(--line);
+      padding: 30px;
+    }
+    h3 { font-size: 2rem; letter-spacing: -.02em; }
+    .ingredients ul { list-style: none; padding: 0; margin: 22px 0 0; }
+    .ingredients li { padding: 10px 0; border-top: 1px solid var(--line); }
+    .ingredients li:last-child { border-bottom: 1px solid var(--line); }
+    .ingredients li.ingredient-group { padding-top: 18px; border-top: 0; }
+    .ingredients li.ingredient-group:first-child { padding-top: 2px; }
+    .ingredients li.ingredient-group b { color: var(--ink); font-family: "Newsreader", Georgia, serif; font-size: 1.15rem; }
+    .ingredients b { color: var(--tomato-strong); }
+    .help { margin: 20px 0 0; color: var(--muted); font-size: .9rem; }
+
+    .method { padding: 4px 0; }
+    .steps { list-style: none; counter-reset: steps; padding: 0; margin: 24px 0 0; }
+    .steps li {
+      counter-increment: steps;
+      position: relative;
+      padding: 0 0 28px 58px;
+      font-size: 1.02rem;
+    }
+    .steps li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 0;
+      top: -3px;
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--tomato);
+      color: white;
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 650;
+    }
+    .steps li:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      left: 17px;
+      top: 38px;
+      bottom: 4px;
+      width: 1px;
+      background: var(--line);
+    }
+    .steps strong { color: var(--tomato-strong); }
+
+    .notes {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .note { border-top: 4px solid var(--sage); padding-top: 14px; }
+    .note h4 { margin: 0 0 6px; font-size: 1rem; }
+    .note p { margin: 0; color: var(--muted); font-size: .92rem; }
+
+    .copy-row { display: flex; align-items: center; gap: 14px; margin-top: 30px; flex-wrap: wrap; }
+    .copy-button {
+      appearance: none;
+      border: 0;
+      background: var(--ink);
+      color: var(--paper);
+      border-radius: 4px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy-button:hover { background: var(--tomato-strong); color: white; }
+    .copy-button:focus-visible { outline: 3px solid var(--mustard); outline-offset: 3px; }
+    .copy-status { color: var(--sage); min-height: 1.5em; font-size: .9rem; }
+
+    .coming {
+      margin-top: 76px;
+      padding: 34px 0 10px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: 28px;
+      align-items: baseline;
+    }
+    .coming h3 { font-size: clamp(1.7rem, 4vw, 3rem); }
+    .coming p { margin: 0; color: var(--muted); max-width: 430px; }
+
+    @media (max-width: 780px) {
+      .page { padding: 18px 18px 54px; }
+      .main-nav { padding: 4px 0 14px; }
+      .intro { grid-template-columns: 1fr; min-height: auto; gap: 24px; padding: 46px 0 34px; }
+      h1 { font-size: clamp(3.1rem, 17vw, 5.3rem); }
+      .recipe { padding-top: 38px; }
+      .recipe + .recipe { margin-top: 54px; padding-top: 50px; }
+      .recipe-head { grid-template-columns: 1fr; gap: 24px; }
+      .hero-photo { aspect-ratio: 4 / 3; border-radius: 2px 2px 22px 2px; }
+      .recipe-body { grid-template-columns: 1fr; gap: 42px; padding-top: 38px; }
+      .ingredients { position: static; padding: 24px; }
+      .notes { grid-template-columns: 1fr; }
+      .coming { margin-top: 54px; flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (max-width: 400px) {
+      .quick-facts { grid-template-columns: 1fr; }
+      .fact + .fact { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+      .steps li { padding-left: 50px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    @media print {
+      body { background: white; color: black; }
+      .page { max-width: none; padding: 0; }
+      .intro, .hero-photo, .photo-caption, .copy-row, .coming { display: none; }
+      .recipe { padding-top: 0; }
+      .recipe-body { grid-template-columns: .8fr 1.2fr; gap: 36px; padding-top: 24px; }
+      .ingredients { position: static; box-shadow: none; }
+      .steps li { break-inside: avoid; }
+    }
+  
+
+    .topbar { display: flex; justify-content: space-between; align-items: center; padding: 8px 0 0; }
+    .brand { font-family: "Newsreader", Georgia, serif; font-weight: 650; font-size: 1.25rem; text-decoration: none; }
+    .about-body { max-width: 680px; padding: 40px 0 8px; }
+    .about-body p { font-size: 1.1rem; color: var(--muted); margin: 0 0 20px; }
+    .about-body p strong { color: var(--ink); }
+    .about-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 26px 28px; margin-top: 32px; }
+    .about-card h3 { font-size: 1.4rem; margin-bottom: 8px; }
+    .about-card p { margin: 0; }
+    .about-card a { color: var(--tomato-strong); font-weight: 700; }
+    .site-foot { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 32px; color: var(--muted); }
+    .site-foot strong { color: var(--ink); }
+
+
+    .ingredient-check { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+    .ingredient-check input {
+      appearance: none; flex: 0 0 auto; width: 22px; height: 22px; margin-top: 2px;
+      border: 2px solid var(--muted); border-radius: 4px; background: var(--card);
+      display: grid; place-items: center; cursor: pointer;
+    }
+    .ingredient-check input::before {
+      content: ""; width: 9px; height: 5px;
+      border-left: 2px solid white; border-bottom: 2px solid white;
+      transform: rotate(-45deg) scale(0); transition: transform .12s ease;
+    }
+    .ingredient-check input:checked { background: var(--tomato); }
+    .ingredient-check input:checked::before { transform: rotate(-45deg) scale(1); }
+    .ingredient-check input:checked + span { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+    .ingredient-check input:focus-visible { outline: 3px solid var(--mustard); outline-offset: 2px; }
+    .print-button {
+      font: inherit; font-weight: 700; cursor: pointer;
+      background: var(--card); color: var(--tomato-strong);
+      border: 2px solid var(--tomato); border-radius: 999px;
+      padding: 10px 26px; margin-right: 12px;
+    }
+    .print-button:hover { background: var(--tomato); color: #fffdf8; }
+    .jump-link {
+      display: inline-flex; margin-top: 14px;
+      color: var(--tomato-strong); font-weight: 700;
+      text-underline-offset: 5px; text-decoration-thickness: 2px;
+    }
+    .jump-link:hover { color: var(--tomato); }
+    .jump-link:focus-visible { outline: 3px solid var(--mustard); outline-offset: 3px; }
+    .recipe-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 14px 0 0; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+    .recipe-nav a { color: var(--tomato-strong); font-weight: 600; text-decoration: none; }
+    .recipe-nav a:hover { text-decoration: underline; text-decoration-color: var(--mustard); text-decoration-thickness: 2px; }
+    @media print {
+      .topbar, .recipe-nav, .jump-link { display: none; }
+    }
+
+  /* tk-shoplinks */
+  .shop-links { margin-top: 22px; padding: 18px; background: var(--card, #fffdf8); border: 1px solid var(--line, #d9cebe); border-radius: 12px; }
+  .shop-links h4 { margin: 0 0 6px; font-family: "Newsreader", Georgia, serif; font-size: 1.2rem; }
+  .shop-links .shop-note { margin: 0 0 12px; font-size: .85rem; color: var(--muted, #6d6256); }
+  .shop-links a.shop-link { display: inline-block; margin: 0 8px 8px 0; padding: 6px 14px; border-radius: 999px; background: var(--tomato, #b63c24); color: #fff; font-weight: 700; text-decoration: none; font-size: .9rem; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thomas's Heart-Shaped Pizza",
+  "description": "A whole pizza shaped like a heart \u2014 cheesy, easy, and fun to make for someone you like.",
+  "recipeIngredient": [
+    "1 can pizza dough",
+    "half a cup pizza sauce",
+    "1 and a half cups shredded mozzarella cheese",
+    "20 slices pepperoni",
+    "1 spoonful Italian seasoning"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oven. Turn the oven on to 425 degrees. Lay a sheet of wax paper on a baking tray."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shape the heart. Roll the pizza dough out flat on the wax paper. Cut it into a big heart shape with a knife \u2014 cut the top with two round bumps and the bottom into a point. You can use the extra dough to make a little breadstick heart on the side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sauce and cheese it. Spread the pizza sauce over the dough, leaving a little edge all around. Sprinkle the mozzarella cheese all over the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pepperoni. Lay the pepperoni slices on top in a heart shape if you want, or just spread them out. Sprinkle the Italian seasoning over everything."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bake it. Bake for about 15 minutes, until the cheese is bubbly and the crust is golden on the edges. Let it cool for a few minutes, then cut it into slices and serve."
+    }
+  ],
+  "prepTime": "PT15M",
+  "cookTime": "PT15M",
+  "recipeYield": "1 heart pizza, about 8 slices"
+}
+</script>
+
+  <style>
+    /* Thomas's Kitchen vibe pass: warmer color, bolder accents */
+    :root {
+      --berry: #a83a5c;
+      --pink: #c25e8a;
+      --gold: #b57e1a;
+      --leaf: #4e7a45;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --berry: #e87a9d;
+        --pink: #e89ac0;
+        --gold: #e8b95a;
+        --leaf: #9fbe96;
+      }
+    }
+    .recipe {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 7px solid var(--line);
+      border-radius: 18px;
+      padding: 30px 28px;
+      box-shadow: var(--shadow);
+    }
+    article[data-category="Breakfast"] { border-top-color: var(--tomato); }
+    article[data-category="Lunch"] { border-top-color: var(--sage); }
+    article[data-category="Dinner"] { border-top-color: var(--berry); }
+    article[data-category="Dinner"] { border-top-color: var(--pink); }
+    article[data-category="Snacks & Sides"] { border-top-color: var(--gold); }
+    article[data-category="Breakfast"] .recipe-number { color: var(--tomato); }
+    article[data-category="Lunch"] .recipe-number { color: var(--sage); }
+    article[data-category="Dinner"] .recipe-number { color: var(--berry); }
+    article[data-category="Dinner"] .recipe-number { color: var(--pink); }
+    article[data-category="Snacks & Sides"] .recipe-number { color: var(--gold); }
+    .recipe h2 {
+      text-decoration: underline;
+      text-decoration-color: var(--mustard);
+      text-decoration-thickness: 3px;
+      text-underline-offset: 6px;
+    }
+  </style>
+
+  <style>
+    .color-bar { height: 8px; border-radius: 0 0 10px 10px; background: linear-gradient(90deg, #e63946, #f4a261, #e9c46a, #2a9d8f, #4361ee, #f72585); }
+    article[data-category="Breakfast"] { border-top-color: #e63946; }
+    article[data-category="Lunch"] { border-top-color: #2a9d4f; }
+    article[data-category="Dinner"] { border-top-color: #7b2cbf; }
+    article[data-category="Dinner"] { border-top-color: #f72585; }
+    article[data-category="Snacks & Sides"] { border-top-color: #f4a261; }
+    article[data-category="Breakfast"] .recipe-number { color: #e63946; }
+    article[data-category="Lunch"] .recipe-number { color: #2a9d4f; }
+    article[data-category="Dinner"] .recipe-number { color: #7b2cbf; }
+    article[data-category="Dinner"] .recipe-number { color: #f72585; }
+    article[data-category="Snacks & Sides"] .recipe-number { color: #d97a16; }
+    @media (prefers-color-scheme: dark) {
+      article[data-category="Breakfast"] { border-top-color: #ff6b6b; }
+      article[data-category="Lunch"] { border-top-color: #51cf66; }
+      article[data-category="Dinner"] { border-top-color: #b197fc; }
+      article[data-category="Dinner"] { border-top-color: #ff8fd8; }
+      article[data-category="Snacks & Sides"] { border-top-color: #ffb84d; }
+      article[data-category="Breakfast"] .recipe-number { color: #ff6b6b; }
+      article[data-category="Lunch"] .recipe-number { color: #51cf66; }
+      article[data-category="Dinner"] .recipe-number { color: #b197fc; }
+      article[data-category="Dinner"] .recipe-number { color: #ff8fd8; }
+      article[data-category="Snacks & Sides"] .recipe-number { color: #ffb84d; }
+    }
+  </style>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap');
+    body { font-family: "Nunito", "DM Sans", sans-serif; }
+    h1, h2, h3, .brand-name, .brand-tagline { font-family: "Fredoka", "Newsreader", Georgia, serif; }
+  </style>
+<style>
+
+/* tk-features: scaler, cooking mode, favorites, quick filter */
+.tk-scale-row { margin: 12px 0 4px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.tk-scale-label { font-weight: 700; }
+.tk-scale-btn, .tk-cook-btn, .tk-fav { font: inherit; cursor: pointer; border: 2px solid #d9cebe; background: #fffdf8; color: #282017; border-radius: 999px; padding: 6px 14px; font-weight: 700; }
+.tk-scale-btn[aria-pressed="true"], .tk-fav[aria-pressed="true"] { background: #b63c24; border-color: #b63c24; color: #fff; }
+.tk-cook-btn { margin: 0 0 16px; }
+.tk-cook-btn:hover { background: #b63c24; border-color: #b63c24; color: #fff; }
+.tk-fav { margin-left: 10px; }
+.tk-cook-overlay { position: fixed; inset: 0; z-index: 9999; background: rgba(40,32,23,.72); display: none; align-items: center; justify-content: center; padding: 20px; }
+.tk-cook-panel { background: #f7f3eb; color: #282017; max-width: 680px; width: 100%; border-radius: 18px; padding: 28px 26px; box-shadow: 0 24px 60px rgba(0,0,0,.35); position: relative; }
+.tk-cook-close { position: absolute; top: 12px; right: 14px; font-size: 1.6rem; background: none; border: 0; cursor: pointer; color: #282017; line-height: 1; }
+.tk-cook-count { font-weight: 700; color: #b63c24; margin: 0 0 12px; }
+.tk-cook-step { font-size: clamp(1.4rem, 4vw, 2rem); line-height: 1.4; margin: 0 0 24px; }
+.tk-cook-nav { display: flex; gap: 12px; flex-wrap: wrap; }
+.tk-cook-nav button { font: inherit; cursor: pointer; border: 0; border-radius: 999px; padding: 12px 22px; font-weight: 700; background: #b63c24; color: #fff; }
+.tk-cook-nav button:disabled { opacity: .4; cursor: default; }
+.tk-cook-nav button.tk-cook-done { background: #526b4d; }
+.quick-filter-row { margin: 12px 0 4px; }
+.holiday-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin: 24px 0 40px; }
+.holiday-card { background: var(--card); border: 1px solid var(--line); padding: 18px 20px; }
+.holiday-card a { font-weight: 700; text-decoration: none; }
+.holiday-card a:hover { text-decoration: underline; }
+.holiday-card p { margin: 6px 0 0; color: var(--muted); font-size: .92rem; }
+.site-foot { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); }
+
+</style>
+</head>
+<body>
+  <div class="color-bar"></div>
+<div class="page">
+  <div class="topbar">
+    <a class="brand" href="../index.html">Thomas's Recipes</a>
+    <a class="jump" href="../index.html#heart-shaped-pizza">&larr; Back to all recipes</a>
+  </div>
+  <nav class="recipe-nav" aria-label="Main pages"><a href="../index.html">Recipes</a><a href="../start-here.html">Start here</a><a href="../cookbook.html">Cookbook</a><a href="../about.html">About</a><a href="../blog.html">Blog</a><a href="../photos.html">Photos</a><a href="../videos.html">Videos</a><a href="../tips.html">Tips</a>
+        <a href="../tools.html">Tools</a><a href="../faq.html">FAQ</a><a href="../chat.html">Chat</a><a href="../holidays.html">Holidays</a><a href="../favorites.html">Favorites</a><a href="../plant-based.html">Plant-Based</a><a href="../christmas.html">Christmas</a><a href="../app.html">App</a><a href="../valentines.html">Valentine's</a><a href="../five-ingredients.html">5 Ingredients</a><a href="../newest.html">Newest</a></nav>
+  <article class="recipe" data-category="Dinner" id="heart-shaped-pizza">
+
+      <header class="recipe-head"><div><p class="recipe-number">Recipe 322 &#183; Dinner</p><h2>Thomas&#x27;s Heart-Shaped Pizza</h2><p class="dek">A whole pizza shaped like a heart — cheesy, easy, and fun to make for someone you like.</p>
+          <a class="jump-link" href="#heart-shaped-pizza-ingredients">Jump to recipe ↓</a></div><div class="quick-facts four has-nutrition" aria-label="Recipe details"><div class="fact"><span>Prep</span><strong>15 minutes</strong></div><div class="fact"><span>Cook</span><strong>15 minutes</strong></div><div class="fact"><span>Serves</span><strong>4 servings</strong></div><div class="fact nutrition-fact"><span>Nutrition</span><strong>about 340 cal &#183; 14g protein per slice</strong></div></div></header>
+      <img class="hero-photo" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAELAZADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDWSIKcntSSyhTkGq/9oRSTPCjfOvWq88hJxWd0NDbq5ZjhTWcNzTAkkjNWihP41YtbUP2rnqzUYs1iitcaPPMA9uQw9Cazp7S6gbZJGRiumWV7Jgp+6az9VumkYHgeleZTq1HK26NnFHPssw/hpuyY98VcmScDcxGD6GoolkkbYiMxPoK7VK6M2LGhCEO2aW1gLTYQFvoK2bDQJZ2DXPyp/dFdDaadBZqBHGB71rCEnqyW0VtOtnS2CsME1KbG2JzKNx960MAHJGKinQEEr3rpMyiIbWJ8C3T64qyrxoP3aKPpWcZCshV84qVQdwZWyKVy7EzXR3dcYoW/ZevNV2Usx96rS5HFS5MaijWivQ7cnFWLa4DkjPSsJenJxUscxiORQpg4HQxtnI60yW0ST5l+VqzrfUDvwa0oblXXIOa0TTIaaG7fJiPHNImGUHp7Va4I9artajz/ADQx6dO1FhEMdwkkrIoOV68U+R1QFyeBUgjAJ4waoaokhhITJB6gU9kSc7rGuTNcNFESqD0PWrOkX0JjZpScj1rMl0W5lnLohwfWtXT/AA9IADO2B6CuW03K5NmbNuxu1EiHEdSssm7ZjCetCPFagRhlAA6CiW8SNNxBx61s5wgveZrGnKWyFZePpULRA1lG+vbu8KxtGkS8gd2FW4JjJIFEq7F6q3X86yeLp3sbrCztdjpUG3FZF1blmJrpniUt8qIRjNNlsrR8BhtJ9DV+1izLkaORDfZ1xSrMHXg9K2ZdKsbknyrvkcYPSq39jm2b/V719VOannRaiyg94MDnpUK3G5/vgVoXNkhBCoFrFubdgdqJmjcexrG6VYwA4Y/WpVkLKGD4rm5LWSFdx/nSR3VxFjDHb6Giw7nX28quevNTAhC2a5yx1FZHC7tr+hrdinWSPBI3Utgtc0dOu8Eqx6VflgS4UMOorChHylvetGyuCnGcrWsZX0ZlKNtUX4IzGuDQ6gg+tSFsruFUr26WGMtnkdqtuyMyC5vWgUqq5NZcmoyF8tIVPoBWjHc2t5GA5Af3qpc6em7KsCK5pWqrRku6Y+21JlHzsGHatSLcy72PXtWLZ6aXnBblAa3lXZx2qsPGavzO6GIw4zTQMfjTud2O1KRXUB5vbzEXm8nBBIJqxdaqiyFYxnHeskxssIfd8zDNRLKduCBXGrpaCuzag1IM4DqMeorbt5VwHjOQa4+KYI4JFbdgs8+GtwSv6VDi5aM0hMv30/moQeorJ8i5mbamWrpYNKRwPOfnuBWhDaRQLhVAxVxw8VsW53Obs9FJx9qcj/ZrWS2W1wIY1GPatLyY5MHjNO2IOGGa2jTUdibkcJIQE8HvU4bHJwQagubiG1iZ3IAAziuaW/bUdQ3tKywupWOFG5I7mlKoolwpynsdRLKuDtI+magab5cnAHc1Qgso4WM7MUCjIVjnNUJHa61BFmmkWIH/AFYHDCub61d2SOhYbzNI2zTMZEKlT3JqvI4t3KF1YjsD1qe9uVfTma3+QR45I6c45Fcu9tfTXCzRsXJ4z7VKqzb7IuNGFtTo4ftMzlvKAjxkMGyak8h3A/dtz7VLppFtbKt2EhVUCgscZ96rT63atJJGJeOmUbrTlVlHXcSpKTskNZSp2EfMO1Rh+cVdsZYLyVpDIpEa7R6/jU1xpUcrF4JAD/dPSnCsp76GdSnyOxndGHvUsFy0UmAcj0qGUTwS+XJDgDuabGrbvT3NbJ9iLdzooLpGjyWANPF9Ao+aVfzrnfKUq374kjqoNRpbPnduwp9TV87M+RG+dWtGzsbcR6CoJtVUD5YS31rIEcUX3cn1AqzbRif5djDHOTUuoylTRLLrHkpunMcOegPU1XGuG5TEEmX9AvOPpVTVdPilkLLKHkIwATwtZlnDHY3Qa8d4WifIA5yfY1i6rkjphRitWjrUtxcWpmQhXPU55FVJft0lvLCYiI0X7/XP4VRXxDaLbGBLefDMTvHUjvVnR7yLMiw3LsDgeXL1/D1rHkhdNltVEm7aGVZ24m80POokT7hyQRUKahPEJIoZkUgkGRxk1r30Ikv1ihXbtG5sDNY19YiNnKkshwNxGK0UOY0hUXUS3vb+SUhdQl2qPvcfyq+L27MZS7cJKcBJz0/4EO31rmX3IfvH3qWC8YKyS7pEYbeTSlSfyOiLpy2VmdGNe+yo0MyMJVOGTrn6GtiC6WaJJreJmVh8yg8qazNKjW90TBRHnQ7Nx7jtVe3upLa9EKqytGeABwazlDlSsjGXK5NW1RuSNBdRqzD92x2l+hQ+9VJdIkSLzIG81PUdamnutqC8SNvLztnG3H44q9Z3UYztO1AMGP8Au/StYza0kc04ac0UchcW0kpKknr6VVNvtU7+3pXcT21vqKl4SFkHcd/rWJc2Rt5Chjy3oehrdSMOU5aSBlcuikelX7G+kiZVl6dmrTaBNgMgAPpWfdwbT8oG2m9RbG7bzq0HHPPNWoW2bSD1rmrO5eJjEzZx0PrW9bTiWOpWjG9UdDauGXGcmq9/YmbkVVtLgRygOSPetpSHXIOQa6FaSMGrM5x9JfkAU630iRCC0jkehNb7Ie1Rk7RzUeyje9hXuR26JCoWpWXIyvNQSOuCR1ojmJxt4qxCSXCRD96wUj1qC/kl+zeZbMD64qxNFFcLieMNVC6t5baA/Yj8n9080xnHW1g85IlXCgYHvTpdEVvuHFbrYQYxzU9nb+ZJuboKjlQkjI07w3FGRJdkuOy9q3N0NptjjUKo4GOlXpIQYvSsrUYjsDDjFFrFJIknvQkw2npzikTVQT16+tYsjOzcmqlzdm2izgu5OFUd6V2Uo3OrS+UuW4AIqOa7mkUmHhR/EaxNGupbiQGSFVQDGDzn3qa81GG4nNuly1tDGcOQudx+tc06zb5YnVDD21ZRvLvddgSzs0JO1wOvuanhjgmxNbN9zocYxUtz9hhhPnxRhpTmPac7gOtOsIR9kVbdQIwGf5hnnPSs1C9rnRzJKyMbVJLue4dri4fA74wAPamafdzxESJdsrA4Ck5B/Crep2rQqd6FiQeSenesRY33gjjPPIwK15dLFwcVq0djp9+t1LH9tdVkY7cqcBvYirl8kayq1spSdQcDsQO9cQ0rAxk/Kw547V2di7S3wMpDSNB8oI6HvUqPR9SK0I/HExri9laXy72QSAtnnoBQultLs8rIzyCP6VkamGhvHVh0ckc9q0tD1Py508w/Kueg55FVKLNYvTQZPDdaZMPMDb2OfQMK2l1GOPT1uhueNvlYZ5jbt+FGuGK4shLyJYzgc5//AF0vhRTLZXQYDZvHDDI+lRKEdwc26d5botaXL9vD+azbDyFYc1YvLF1izasGAHTuKjS+s7CR0N3CvdVTkg+lTw31tfyCK2uI8sv7xlbkn2FTFuMdDkmnN3toYljZzQzyvI+6ST1OKu7mUbZHRR6gZq5Np8pkIdlLKvBAwWFZF3JGkbF5MqOuD1rVS5jNq22o64uY0chSTk9AOT9KmS6doTEUMUbnZvVhuHrmsaeK4mVXtgzM3HA+6K1E0+ODT40uCUlcnvkmsJSc/hOiMYU/iEv9IWKOFUuyybhiLuc96o3tiUuCQCwGAS3Jp8tw1q8Kt84ifueorovssYijYuHY4wT39K1pq90DnZJ3ucLdzNuOc5zwCMCnpqMhRVOCTxux8wFak1uswyqkNCGVkcfeGTwD7ViS25Rz0+U8EU3CL3R0RrPY6CwvzM6XfVofllHdl9a05wjlpFZJYXXt0+tYXhe0e6muVz8gjI6+tWJoJtPmVIUkcH0GR+NTzOGxM405StexTvreKFSIkJUHk45BPaqJsT5mxGJZeRjua3JGvCn7y33KeuBzUtlpTTyLM0gCdduP0zSVRvYTUIatk+k2FyNGjeGTyzvJkUjqKL3VraFNkUe6bb8zDnaa1L6/aysivlhQflGO1Zlxpo+yHsh7tgFu+QapRu9DnUlJ80u5zsmrXf2gNJdzLGeoXGPyq5p+rXb3C7XjkUHJEi8/gRzVSWyje4ZEyQoyc8c1QkR7OclWwO2O3tTlTutNzqhOD91o7I6miSRz2xwivtuFHO0npW88aXkQHBPUH0rh9LuI/tdu20bpiI5FU/eHTkfka60XJtmMcaMxUcd9w9RUQlyrUxxFKzstzOu7NvO2M2zb1yOKzpPJMnliQyEdduOK37t7fVrUFCwdThuxHsaxrbw/arcvJztPr2rdPscUlL0KdzbxAqVbJU9RT4pHhbjIPv3rbazhTaiqq49O9VNTt2a3DRLlouuByRQ2UiS2uFmG1+Gx3q7b3kkBC7vl9DXM2l2ZMk9B0rVimJUBuQe9Ck0JxTOnhullTOaGiDg7HxmsOJ2jX5W47ipor2SM4atlNMxcGjQFvIMhgD7imrDIh4XIp9veCQYJqwJBnBq9CdSoVdT82cUqYPAb6irZAYcEGoWhG7cnBoEc5CPPk29h1Na8CLH0+6ahs4FjiAK/eqxsEanb93PSkMnKgpWbdxB0IPbtV0ShRyelYmsavDC/lo25u+O1JspIz7kCFiGxz0FZ9yscs8MbErI/yqQKljP2pvMLHaecmkuJUaGKa2VzyVQkdW6Z9utctSbeiOulTW7NA4tY5FDLGGAVSRgZx3rKt5bWCFoHBupHkDEL0JFX7+0CeWkuWIA3BBwOOT1rLS1miugsSBnPTHQ8VnCFludLfN6DZb2Cc+VcRSJtbPHO2tHSrxYB5byDyJjlHB+63oawLmN4mwwIJOCD1zVrTJESYxXABjYfMD3q3Gyui4Ri3Y6W5xPOyTfJBIR5jBfmPfisaWOJWYPH8q52DOG9smtiXSLmE4jm3xHBGearNZTTZlnm2KepxispSd9Rp0+jMq1sBd3kYLbEBGQe9b+rwyWt0s0BAIxhh61CNT0XT4wkazTueGkQf1NXF1O0vY9sknlAcgSDGR7npTblbX5GTm7pxWhk3cMGqBpJcRSjv/CTVGPSp7e4Do4CKd27PX6V0q6fLgygItvtyozkt7+mKyZBAZXieJ3kOflQ8KKSqT5rMuMoSV4leW7lktBasp2oSwYDJP1q1LJKmlJbwBoQ/wA8i/3ienNPn8iC1UW6fI/J9SK3/Kgmtt0gUqxUIQPXoK0iubcUqiWqRxQuFRwpj2EcPjjd9antJILiQwxIVzyOxB9c1YubZ7ZJI5rMbWcxtK2CysP7v+JrGMZXAXf5xPG31pOnFmyrabaHZaHqLSTfYbybcwbEUvfI7Gpdb0mJnSVI97FizRJxurldOleO4ihQEzFxjPVT9PWu4v7Rw6SrOIwpLkDnP+FK0uV2OavGEZprZmcLi30uLE5MZdeVHOc+lZV14gluCqRWqOR03nJq1rFp9rhgnGJGbIOw/d9B9a5+a2ZQwD4kQ4X3FVGk4qw4qD96W5I17bvujlgZNxyXjPf6Gtizu5LJQrSme2HCsByh9PauSLNyXyMHj3rb0a68nYzIrxOdrDP86U4uOqN4xhJPlRee8hGHUnKsSCwxjPWoDbm6XFt+84yzKhJH41vDSIJbpo2UBSuR7irItP7OtpJrYE4HCr2A7VneVmzJ14XslqQ+HoIrKC4Q4DEjec5xVxjGkIkkZQm4nJB5H+NUbJnvLNpMBSxJ2jrnt+FQQTNJI1tOS6heh4xzj9KpSaai/vOeUOeTkynqGsXCswt1CRnlW6t/9as9dSuYY3d7yTcG4HUN9a05dNWGVI54mSFgQsq/wn1NYr2LXZdLZZWIIXBAGSf5VfJ3OiFSnHSxbfWlvo1hmYIcjEjdAff/ABrf0u5jv7E2lwR58QwVbv6MK4SYNuIOQw4IPXjjmt7TrW4vrRJIzie3G3IbGR2/Gmvcd0Ocac432Hf2XJZ3DKzFomJwC2Cp+tVNQiwinYCc5YgY6itCWa/yFdUcj+8tV5kubdg13IsUMv8AEEyTjtSVRPYOVaXYeHdMafUYWeM+WpLhgOuK3hcwJftZSApsYlWU9D7VR03VrS2ZfskNzINuWIUckVLc6lpt3qKTorpcfKGR/kP+BqG769SJ83N7ydrGpJDM07lVjZWIy2cHIqG4leHek0Wxc4B7MPWpJ5ZbeUllxKRkAfdcdj7ECrMuL3Tw6r8wGcGrg0m1c5535U3sZLxBSjIyqPUHrVgSvFMVCLIOjEHg1CV3Ak8DGOBWcuoKL37JIDGGOEJrbZXMWyG/s/st6wUYjb5lx6U9JCE5PNaV1aNNpyndmSE/pWQ0bAYosF7Gjb3HTd3qySSMkcVlJnGPSrUE54B6UbBuW1ZwCAenpVlLlwvLE49arAc7geD1FOReT+VUnYlq5oW18jKNxwavJIrjrmuf2FQRtPFWra7VVCuGB9a0UiHEtxqMAjg4psz4XIx7ikLfKVPB7GsPVdRNqhGcseBQIi1TVcMY4Dk4xn0Nc95cryHzWAye3JpxuQHYnls9fen2rPO7PjgHCispStqbRjrYswSxNBPHH/yzXlvf0qjPeNBGscZwdwYqP61o3VibS2zbw4lkIJIzzTU0yRo/NmhXceVbriuaDi3dHW7xibPmQXlgWRiFkG5Tn7p9PbvWFqL3I1TcBvOAF4+9juBUFvPLa3rGPJxxIvQN6VdluoJ4z1R+28dPoRTbsrG1NdUNuYorjTd6nE0bBHU4yR2rIihd7tY0Us2f09a0BsZdoimPOSQP8a0dM0l5oJ2B8lgpIXqWI9f8KXPZWKfuvmOiQ25WJHmQMqjcD3wK5LVru5v7tyrEW6sSgXPC+prTu3MP2idnys33IwPuetSTWUS6fHcAO0TAF1UDdg9T+HWinG7bOVJJpnK3LlYkjAXCndxxmh79pIDCwG0twv8Ad+lWkRZpRiORxHkFduQCOhx79+1UtkbufO3KTn5VHU9se2a05Y7HVGrPd7HQ+G9UeE+RIu+2Y456Rn29KmvdElbUfPgbyWYltpPPFY1m8kUotwVLSqF2Jzk+/oQa6DUNakWPbajY4jAdyM447A1k4u+gqurUoLcr30GxVQAPK3Bx2qzYXq2sAtLkgD+BiOB7GuUnuLvzWd53YE5LbuvvVhbgzRiOVkcKuQGPJ/GhRlF3Q4U7rlkzbu7a2dZPKO13fcGBzz6VkXKgXGC43RjAIOCDWommQzwo9u2cgfKW5FS2GmWpkfc6CQcHPUfnUKd3ognKEFYr6JppgkW62s7E8y9l+nr9a1PEupRPB5MT5kDAn5gB05qrqF3cPbNBbLIsCAqcDlvf2rlJUMqmUKW3E4J68VqlJ3v1M1BTak+h3OnXdvcabHCzRNIvBwQT9eOtYepWslvMY1VZUUEqTnJz/h71zdvP5MqnBGDzg4NdHpuo/awIZVeRwpxk4LYHQmrm2lqVGktWjIuYU+0twxRuMnt6U/SIJJb9YkTKt1IGcD1rTKtdIiRW5OznJIqzaRSadaveplZw/CkHHPc+tZ+0urFW9ntubV/qcNgsK+Xm6MY/ddx9a5681rU8kyXKwJux5aKM1KtnLdxm5uGdriTJeTse4x7e1Z72f2mUDeoZvu+acD/vqq5NdDKkoR1krs1bPWZoYWbz4p/7wwFYD2x1qta3EhvftwG6MMQ6/wASg9iPWsQrJDyytDn7pP6/hVnTrk/bA0YdosBX3dSD1BqXBxW5uvZzl7q1OuuWX7CzW0xlUkuhPO0+me3P+FUb9LG6nRhM8ciE7yUyDxuBOOoHIrPk+32Vy6wIztzsA/j96X7XeSAtvWMHg/Lim6mmphGjFu8WVJrEQuVbJLfNyCDz9a6LwxaBLC7EoIZztxnGP/r1Hpg/tBwkt9kjgR7gDVuU363SW1paC2gDEs+AcjHHH1og3J3Ir1OWPJ1GvHFZWzFsu3IVZDkk/j0rnrqGZiPPR/MB2jnIH51razIYBCTJ54VgxZhycHpWldpE1iJAodGxyeig9/pTpxve/QUZciTXU4VpprRmCMVzw2B3q0LiPULbbIyq6ryAMZ/xNW9Wtnt5D9nLSxsA+NvKj0PvWFOhjwwH3jnOMH6U3TUvU6aeIbdmdfoV5LcqLC6YvNCN8Ln09DWol7IEZhC0bL8siYyR6celcnoksv8AaUV1u4jVhx24xn8zXXTLcTENBIqeVjcWX7wI5rJtoyqxipvsUg8N2PMtpMbGwwHHPoaPsEMj7pI1Y+p5NThYIsxb1Erncyr3JpzYVTtzyMn1FbxldHLOKT0BQ8Uoxgo3BB9KqXNoEkYY+lT3Db2RmIAAx8vAJ9aljcXEYyPnXg+9aRetjKS0uZDQYHFMXMWM8mtWWEAE4xVJvJkOVkQj61bRCkJHd47VZjk3MOeD2rPljwDjp7UyGR4m61DRaZsDBONxzSAZBxnIqCG4DgZOCakjdg7ANQBavZvKUr3xXF3lw13fNnooJ4rotan8u35bLAda5O2cBpZCfvHANaPYhbjpfKwMDJI5q/ZbLazjkkXcTyFB6k1kXLgKV9+tSRs93cK6ybFHCg8YArGa01N6SvI6DTL24v8AUXaXPkgFUXPRfWtRHtdOtDEkxdJD5igjOR6VT0+WKwtxIWyko25QdPf6U6SVprdQrBGkGDs42r1GBXNTk76Kx01Ip6GDfatK0rGGGNFz1wCTUFvqd08g3kEbvu7Rt/l1q7qemxiISldpxkgHn/OKwyHOSCSqnBwOnpW/Imio2iddpmpIl6v2uFArEKJU+7n0Nbd/ttbeWdz5agFmdeuO9cBaSmGZFkKlCd3Xg12ERm1TwyYlTc7FkJZug96wdNR0Y68VZTgZN9qFtPHh7jYTghW4J+tS6ffFLUxz/PAeFYc7f/rU6Tw7alIxLK00qqcBj/D2Aq9Dp6W9mhuERVUfPzgAUOcU7QZjSk18S0M9S1nKTZzMYHB3lWwTxiqNwwitmhKxOXA5dfmXHYU6/vtPRttujMc/fpbDULXrLp5I6llbPH40Lm3aO1Wa0RW0+OFtRgRyweR15xxjPb/Gus1CygklJ3KA+0EenJ/KsV4dPkInsztUHJToV/wrVtb2HUYhbyyeXMcHnjfjuK2jNXcTCak0pbW3MO/sraRXeCeNJI1LPEw27jnoPf2rMWG1ju3iuDMpUH7i9T6YPIrY1iC9iJjkw5STcszLkufQn8Kri6CXrTXVhFMpUBljYgDHQg+tHMS1LpsTeGLt475Qz43Hae+AfatO/EyQyR3cEakuSjoO2eKytGtzHcteO8cMYyYzO2ATWxeSR3vzW99FIwHzKrDDGsZX6FVvekn5Gi6xyWzybhlQcuTkY9a5B4Xj1E+WmIhlZUUZwQMkj0yOfartjqDQM9vd7zGSQUznYPb/AAq5dww7HEI85HyyyqTuHf8AEda3500YuEuhyk8YnjeaNQSp+bGeO3NS6Y/l5YE7weBV25t4QHFrJKVJIbeQNwxwQPzo0vS2mkj2soXdjjn/APVUzknG1zooc0HeS0OxitIZIlmEY3FN+MdDisnVDcixjeUE5OMAdaXVddS3lW3slPmIAm8n5cDtj1rIk1W8d3aW9eMAZ4Xg/hWTV9CKdKT946Lw9OktmYOPMi6Duw7f4Vmy20a3jxSo5gSMvsnALDn5gpHccfhxWPFrAWRWaMbwcmRDhvqK1v7QkvLcOyeaACu4fKwz2P8A9atOdqNpFvDtScl1M/UDA7ERO8kar5ao4IPtg+lR6NZ+Zeo0jDbkfePU9APwq3bwz30ktvHsRowNwIycVoWaQ6bG6XsO55R8rHgge386h1HYXuxvZ6lnX7gbkt7ZRvjG0SE/pXHTxzCQu7sWJ2nPBrtdKsory0WR9zNhh1xzmsXWIdkaGQeYrYXcEx06hvU+lbKOnM+pFOai+SPQo200Sqy3cJSRFyjIuGJ7Vu6RrWI1SeVpItw+cNllP8651oHNlE6YZJnYhUPKEdDz/KqiPtkVsFQvDMecn6Vm6dtYs3jONZcs0d5rGniWMNAgIOWO3pn1rO0/UWsz5Mi74VOCh6r9P8K1tL8y60WKQSHKgqDjqOxrN1G702Jcn55OjmMDDH6mlK6fNHQ5qd9abVxbm7tnczpJGcjaQDgn0z9K5+4jjmeVg6K/LHByKnM9jLdSB4ZgvdQobH45qzJbQXGj3UenzIz5BORhgM8jFOM5SZtKMYLZl/w7AJLeOZANqkhkKgArj7314rYgu4ZY1kiOVYYYbeo6VzOiSXEMckcjYi2FGI7Ejv6VZ0+7RUZ5tvmhjjDcMSfQdCaUGteYxqQu9C5cWr29/I5mGwoB0+bPbmowr3dozwuyuy4DE8j8KuahGZ3jDgDCgkg4INZGp6gdMulWZZJYsZwqA4PbnuK0grKyMJNvVk6iaGGMSSfaFU7cnjBqeK8jEyj7O8LsBkZyp+lJJcSXVqDbxbIXQMUxhh64qOS1UzKQWdOMF/lI9sVpFJaIh3b1NW5jBgYjuK4C9Vo5jt457V6DAFaNogcgDjJ7Vxus2wid0f5XU8e4q52auc01Yh0u7IuEjlchGODk9K6Ca2xnGOO471y1pEkjhJJMA9DjpW6881ksaTENtxtYdGFZRlYnmaFdGjwRUkFwA53CrjRrLCrL3GQKovCVYY9ea1aNlIzNcu/MOB36iseMgQZPrV7UFLTEmqWMdTxzVMEQSSBpV74PT1q1NvWAxBdjMAwYDrzVFpf3gIxgEdRW7dzRuCq5DKCRgdBWNTRo3otWaI45jLYRRMz/ACDHHU1saPeLNYLGoBuLf5W3dSvOD+v6Vzk+MhlchWH5VBCZ7a+VoZGDr8wZTzUKN9ToZ2OpYvYVKnLY4x3P/wCquZNsVJjZef4sdsVrW99LJaI00PmM2TkHYw9OOn8qrzEyy7Y43Mkh/iABz+HFQ5u5tBRsZUkB+0COMZJOM+teiaLbta6PGrN97jHoO5rG0vRFhPnXjxgk/wCr3YOK3JFyghiVWhAwQHGcH09KiVS5lVatyoq3mwQYgyJM5D/SqQL6kzRyI+xI8hlPV/pUt6/kQKAiDsmCTTdNnQBGOCUwrgHOQDkHH41NKKUrsSemhz1xaT21yimLLyliqlQc49PwqmY38zMc3yPuIL/J07fWup11kZfMAeMRwuFaKTDIMjHHcHgHv/XnruF45ULScbVCRk7iEPI9v17106Fqc35FSwuDFdRs+CucMD3Hoa3prDbGJTho3wVB/SufhtmkukSLnc3yjuPr6V3iI/kQKELRRR43k4yfTH9azqKNy51ZKKfUwhHNgoEdyo+UMSdv071BbyOtyGuoofLBK/Pk8/nzWw0QKzTuojTPWNid31/+tRYW8F80ZGCkeeFGMEE8fWpgk3Zak+1bTurHOaxbuswk3fu8DaCMdfQVUUtG6vFgNjH1rodbiIeS0jTaikMCR6en51Su3kkh3SiOOHhAEAxgc4z1z3rS62LUpJXQlvcQ3EsP2yB9pHyvn5sfX8K3ZtIDPvhZo4iQEbPEmR1rl7poRK3kF2iLArubLLx83HTn+ldzoMgk0RGYk4BwPb+tTyRvYirOUY+0jozIj0yA3rwyuZDGoJXOOvtV+UeRaRwwKkbudgOMYzVUxaWqRBrmMPGML+8JI56fT2NQau5MsL2ziQR4Y7TwOelQuWOxlepUa5huqWotrZA3yl2wH2459D6ViS20swKgFVXhgPX39K7eaSG805vKePDr8gccKfQ1yjQySySxRxgTFQnyv8wI74PXIH4V0S0eg4yb+IxJIGt5TlRIBwccVseHbkxSKZOU3gFfUd80r2hn8+aKeJBGoX53wSQOo/KotJR7nU0diFjBG7ooOP8AOazm+ZHRTdr32sdw2lqL3z0OFJyR0/8A1/jVC8s3jtrj7SzvnJX1UdsVW1bXJGZorEsip8pb/Cuae4ufN3Tb5Q2cEsSDUWi9UjCnRm7OTsb+mXQ06Rra7crHIeCD9w+v0NT6vC9yZZVkKgFTG6t8uCORjv8A/XrnBquxMNFvG3Hz8gmrenSvdxkWrmJlGWjDnHuRVKUoxs0bulG/NcuRwQTWm64RVOBHlF2lSPb3rJa0aSdWljxEz52k4L89APf1q4lrNdXHl+dM+RuI3kcfhWoukGO2LWyLHMGykjjcsg9D/jSU29EZzcYa3C4umAGnwx7FiAMhQ8HPYe3+FZd5ppnmjSNhhsDg8dfy/OrmhTFr6a3mjCSTnPHYjrVbV4LuxmCK7lASw5wSO+PwrSEfduJS5XypmTdWVxajzguUU8nrVmzvhPLbtvKTwg7SMDd7Grmm3wm3WzAyWygsGxkg9eaxb6MRTiWL7rHIxQ4Ka8zaNRp8stUdVptpDciW7t5vLJbEsZBIDDqPpWnHplsjrd+VH5uNwAOQT7VkeFpnS3vWMTSK23pjrg5P61fuYWmto5I5WMK/xRnbn1rnk1FamDu5NXLDyFn3MDkj7tRpFFeRtCEQSqcop6H/AOvUEd6kiAQLI6oMZI5/PvWTd67Na3Q8tPnByN1dEdkzmmrNo1rm7CK1tLlfU5CkGkMomXKyKW9+QasvBb65ZR3Uahg3Bx95D6e9Yk+my2zZidsfXB/KocKq96Mjk53fU3LJ5o5UV0Gz+8pzxRrWlJfR5xhx0NZFrezwyL5ilgPWujjm+1WW+BhvxgZ9fet6VTnvGSsxvXU4WXTZ4JCrIeDwRWrp8JuYTDcBdnqc5rbsrO4Nvi+ZXlz2HapktIwWzHjB/Om6KZLSIIxGtvgH5UGCaikhDrleh5FaPlqiYBVV6c01oiBnHHatkrKwHDXqZlIFULpfL2sBnFat0QJ9p6+tZd+5ztQZb3qWWipL5aLu4ANTs8heKZcCF1G446kdagcArtOMir2mMJYZLd8HHIFZT2ubU9x8Kr5irgFWAwG/xrRt7O0kikuLdWDr1VjnHrUFtaBruGN1LqoyMdamhvPsNsEihBy53Mx71zcztdHXJX0LVtbi+jUSB4F7OvXAP9ag1K5mGY7E+VCOPMIwW/HsKvi9a8g8jYi/IWIA4OBVW+sEFsXnjw3XHOcex9eaqKctWKKSkYM8jRuvmsHJ5POTU39rMsyyQfugMYAY8VTmiOPm3Z7e1QvGyY3K3I+XitFCL3Oh15LQ6i0uTqjO3mEOo+513Vl2sc8V3JdLLyThMenoRUWhs66lEEYjJ6/hW7BoZt7iW6J3LJkhs54PPSoty3SMarUZKS6i/bA8bRTAqSMFl+ZSPp1H61mztDnK7pCy4G1Tn0HB6VsDTI/KJml5Y5BxjilvLaK1iCxAPJL8oz296zSlctVo7IoabNaWcizTGQz/APPJDkkehY8Aewq3deJYZbiNvsqI8XKkseOPasy9gaBP3gGM43Y6mojA0SidWDB8or90PuPT/CtOXo2U+S3M1c07rXIrhRHIBHvGMqcqPwpml3r2F0Y2VfLznPofUViX1v5UgiLq2wlQyHII9fx9qvaRK11i2kG4qMR+v0qXFxXMgjyNOy0N3Ur2a1njniQ3NsysSu0FRn0+tZM0lu2pmXyd9uwBKAlOw+XB7A1LCkpdreGZhIGOV/h47gU5bC6nQlmXcQcDABI/Kp5r62JUYL7RnTxQvI8nEUZb5VHJPso7/Wr9zdPNYraxv5MSHGwdz9ap20ZTVIEMMgkEoJLjgY/nXSf2ZGth5yqC/G4LxnnpWsVzBOajY5JJltlbfFvyeH7k/Wq32uRJRIrEP65rRt/tDtceRDufzsurdJRyAVHr34rOuUUyFhJvYsdzbdo+oHaqUFcI4mT0Zs2F5NMF+yIBIBmUDnf74qxLdNK257f95zl06knjnNZugnyNQhIO47u1dnNp9ksjMX2swbuQCCfSsZK17MqrUUWrrc5n7DJeFvJjdmY5YvgfypptJbDYd5UPhCMY2gnmujZ4LI75LuHIX5U3Bccfrms2/jS8ia4jn8zefmQNnb9MdqnW2pmqjb20Ll/Yqto8yozYBPynoQD+fSsDToYzJK8z5kXa8YKkb89V+p9a6TTbmO80820xAmTg478cN+Nc/wCVdWMk0alVi5YAqAGxwOD/ACrok1ZNExUneDK80dsDM8Sz2+9ZFlt9m44zkc+nT6VV06ZLfUWe3fKqPkLDBJ47etb13KYkH2iHbckHDOvGMY2nHfuD9KwRbn7WpyABgZUYzSk9GjSgrS8j0K2sIHBuUXYZ1BwB93jt+NRPIlk0MUskaxHO4uwzxVDVNQlgt47S1dHIjAcY6HFcxcQXRly4O4jIYnp+NTu/dRjClfWb0Nu+SFbv7VYXCM5bcFU8g+3+FXBrNtcxILuMRSoclZBx+Gf61xl09yvM2XUcZNX9Pv1uAkE0fmAdDu+YfQ/0NF5w1On2UJJK97feX2t9PS5ElnIqyY+XMoAzVWe1tZZF8u4jMSjAAIZifTA960zpNukBnMqhW5GeARS3FlAYLW8sioBkO7+lLnbuZpxukmWrCyk0+2UQxtLC6gyKMHBNaDIkOluVTahThfc1mG1vJcCKZ4QTl2HofT8Kv6mxitoIISRgj64FRBcz13MaulkmZ4tY7WEQWxIX72CST71g6haM7M5bJHtXQy2tzNjJ3A9TkDFQyxWVvlZbreT1VF3frXTbQwbvuc1p+oXWmzbrZynOSMfK31Fbv/CVQTx7Luxk8zOcxEHn156UyVtMX7ttO3vuC1ALmxikDLp8qt6ibJ/lQk1sZOKZNBNb3rs0MEsag85auj0tyP3bBcdiBj86wo9VsCyhjNb/AO9GCPzFaNlMssgFvNFOh/iV+R+BpxuncfLG1kbXzFwdmPXmqV9dGxhmuJ3Xy1HyqBzR50qXQAt5H8xRucNgbvpU00EbxSBgsuTna3b2rfcztYrWd7bapbiSDJwQSrDpV8EEhTVSyhhsreOHYkTOfur0zUVve+ZqE1oqHEIB3k559KSfR7g1fVbHLXxXcSAOOhPWsecFm3enc1tXqjDd6ymjLI30NIZneTgFnY59M0ttN9mu0kP3eh+lLLvEiEHO9e/SonTCnd29al67lrTY6W0kWSXYrEEHyyRxxntV27s7G3BVt7Njdn1/+vXMW17KGQISTgYx61pPqVytqVRw4Q4IcDKntXLycrsdqvJXRIk/2a8jk5WLBU5HKgjr/Kt55Bc24V3BPfbyGGMflXIwzTXaTeYBuRc5Uck1Zsp7mCFBGWVWyWjb7uf6Grd4ijZ77jruHYWDcgjgdxz/AJNUGidvlVju6AdzmtBrk3A+S3APQneeTVi2sJ7xSzL8q84UYBx6ms1LlOiXK1dk3hrSf9JEszDJ6Acj6Vu3cd1HNPHB+7g2bhIOTuPUVn/29BaRrb2cIlmQfe6KPaqia/erFKzTJG5bIiMWQc1DvLWRDpVJ6rYpXOoarYOFlLswzksu4ex9v/rVe0K7mvb6I3O0MynoMdD2qW21+SQgXkar/eZE7U2cW8NyJ7Nz5iYfoe9ac/W2xkqEqbtLqReL4WT7OUG9N2GyOTgDr696oabcxnMcir5JJZoycflWxc3ceox/vU2EDOD/ADHrWO6xoUWQKgB5c96qc1LY3pwcVqJKIyjrbx7lYgBWGWTHp7VN4etmn1FACFCqSx7Z5qGCZSWFsJ8Nwzj5QVrfhRdK04YjR7iUjaoPGPUmob6A3yrTqaENqtsGkjZIgz/O7KOQO3/16GvtP84Ot1CZFBBQMCWrj9RnuLiQtcyOw4xjoPoKjilhRPKljDIejD7w/Gko2ikSqClrKWp0GqQlFW5togisxJIOCD6/nVnTr+1eD7PsCEnJjY4Hrlfx7VhWWsFAY2w0a87DzuqzLHDKgeBXMRxk7crknp9aE3F3RUqSjG0tu5d1VpRGgDxyIkhcJIgJJ4wc9vSsK8gNwq3TI6MWaN2I4J6jB/nmtKeKe3tftCZMYH3euB7ZpRprTqkhmwrHLYXBIpqbXQnkp2TuM8L2QkvDKxCpCNzE9PxqbVr6SRzApIjLZATgsO3vSXLwwW8dvaqyjeQxI2nGcHNaL2gJecMECFmk3DII6AA04x52KU1fnZx94mJGYxkDocHP60WV2LfeyP5bZ4G3OfxrWnUx3od4xJbyISvRht7HH9KxpYY0lkJCupVtrJyuexFXZPQ09q+xr2khvSZUO25jPDR8Bvp7/wA6uvf3aqFmjWQ+rLgiuasZTbzqxLAHnj1rvX0839tEX/c+YgYlfvbv89qycZJ6MdWpGKTaujnJy0gXfEwzgKzP1PpV+0sxbo890oGwfIAMAH1q3q1jbeQzST/ZJY8GOTcMvj2qCLULP+zfJuZgxA2s4QgNx1Oe9P1Zz+0nP4Y6C6YkF7bPIy5cynPHbHH07Vn67aSWFuQvzRO2CCCdvvTrKR9Nn8yN99ox+Yr83HrxW87W+o2pAdWDD5ZM5BHoa1pcrjYdTmjK62Zx9pdwySG2ZnMJ+7vQEoT1B9RVZWSx1MeXJuiDdAvIHcYrRvNNuLO+LxxmQBhyORj0P4VBL9lvCTJBLBNvA3KMqF5/Emm9U0yoys00buhRLqGk3Noy7in7yLd2J7D8RVuwjc2/2W+jTy1HBB2n2qj4ahltbSSSUFI3bDPv27QK1dSubRQJSzskzAEq2Qvo1c7dupM3ebS2ZLAqrEIlm3iJsfQCoZ9ona5uAWzxHEPT1NLZxv8APcNscbiBj+M/X61Q1e/W0DFzulNa0oWXM+pzTblLliNvr2SRcyMscY/gBwKwLnVIEJCZY+1VbiW4vJCZGIHYU77CsMAllUtu7A9PTP1rTnNFQstSJ9WcniLj60z+1GP/ACy/I1chigjtZPNhYTEcFh8tEP2YQYmiyScEr1/+saOdF+wK6alEeHyv61Yjkjch4mG4cgocEUj6bbPko7SALuKIR8ufc1Rl02eJswFiQM7Tww/CrTTMZU7HVaf4gurbCzk3MXr/ABD/ABro4JbbU7XdG+UPLBTgj2Nea22olG8u5BDdN2OfxrW0+6mtbkT2z446dnqrtGEonaiO3BSzZmkZV3Dfz+ZqC9mFgyGG33vKw37V60tneQXlu13bxgz7cMh659KnW6VriOIo4kZS2CvA+pqrq5FrHNXsBYHAzWNcHyiVPANdM8Ybsawtag2puHTsaBmXDErRc9UJxVa5jLqWBCgdiamsQZI2QMV55pLiKNCfm5HUZrN7mm6KtrKbS4D9V9+1bEkS3Vu08Qw45I9ayJUUrxknPTHar2k3hiR4CMtglP8AaPpWdSN/eW5rSnyuw+0EEcaTOzB3cpjPArTmmUCOARKzv90qcVlxS+dA/wC5+cHOzpg1p2GmJdqsZkCOoG1SaxlJRd5HSkpK5qaelo/DrscA9e1TXu2aJreJjFH0crxn2FQ37G2YR+YoKJhmPVjTdLuVnhmVyWKSDdjPAI6/pRFXldmS7owL+BLVvLAIGPXrUEMTyY/uk4DelX/EVuy3pmQkh1yazbK5eGTG0tx0x26mtWn0OuE00rlma0e2TzZU3IG25BwDWloV15ji3lGIm49cH1qpf6kZbSNWYlieeOOOhqz4Us5Z79H58rOcH+L1qGrq4c65ZKWxo3OlM10UBAiHJI6Y7fWqEtlGkgG1ZT5gTjsD/M11GrEW1q7bZnDELhMZ/wDrVHBc6ZHuWK5tyxbJAcZzWXLZ6o5VVm46My4ofssRkaFSCOEGOR/+qqtmPtkkrOREhbnfk7eOasa7DPbQGYyGeJ5MqFHTPQcdulU7GVUutl0hEc2Ny+hqoe6/eKi3K9tyLUbTa8kUIAaJdzZxgjpleazvs8gEcnlYjlz5eepAOCRXR6natN5kiBWLAHGfuY9KzrbTzfXsduWWEKoJBBPPcqO2a1bSZavy3ZjTRLDIVjYNE+MO64IHuOxrpNDEljePasUlAAYgfdb0/nWZrEbf2lcKRGNr4BRNoOPbtWhoAihM11eMTGo78knsKmTvoWv4bvs0dFsEoki+zBMDK+YMp+lNvI1UBldY/LBBwN3B6GuT1XXLu+d1gdreInB2Hkj3NUZ5UXaBcTswH3jIevtS8jKGGk9W7G3qlmxnW4e4Z0CkMvQN71bsNWgubcQSMpaRduP4ZB7H19q5xdTkTKPM0yY5WX5gfp6UgQyOjW21oMnchUZT/ZP9DQrxdy/ZWXLLY25rf7LcB4SsWI2Xgccg9R+lQG6tzo8trJbGG5XC7l/iHXJ9iabDeTxHyyS8ZHCyDIH/AALr+eaWTzLgjbAAxOOCTn9Kn2ivcr2fdmVbWpe7Re2Rk13OoXf2ayhhTiQKGBHas1dBhFtGZJH8xgdwBxgY7VWsJxPPKuXIiwoLjJ4JFPVuzIk4z26GZfLcC5NxMfMYksSTkVSl+0BjLIm7IzjqPyra1pGsbtCIyUyQzZ254yB/OnWDx30AhlwCoO3jn6H14rRxSdmjSNWXLzI5y1ufs84dXZV7hf8APNbdq0hiW7st0bOdrxp93P0NZmp6YbWSQqdyDGPx6Vc0G4kt5YTuGwOFYH0PWpqRtqXGXNF2NCS8vJAUkiRmUZ4BXP4U62s7m4gmuECq8Y+6q/MfYZNbFr9na8u2kQIqn5WY/eGOGHpWVrC3kMqXWnXC/Znf95jjGcDGP89aSS3cjl9q27KNi1balC8C2htZDI4wEU4zx3qC70uYRK9zKrTvKFSJG+Vc1WvtSa2lQWMi+cp/0iRgCT04qxot8NR1eFcg7QWb2NQoaqISlZOUdDbu3SytewES4Ge3HNcRPK97cNI3TPA9BXReLJyscUIPLnJrmzE6xu4DEDrt6D61tUleVh4amlHmZK0AtpT5hBULuU9Q3tUCXTsZcLv39SRninNNcXUIt0VpI0bPuM8D+tTWM62XnJcQI3nRER5IIJyPyx6UlEqdVRdt2TWRWaBYmncKB8wzlQD6j0q9JZJHmG6VGcfcLrkMPZhg1jz3oFyJypjDqAwA6H/CtG1upJ9NmQsZSm1oWXkjGBt/z6UneDevockajdS0+v4EVxow+9CJIvr86fieo/KoVujGXhvlbfjcG4Ib8f61pPfyWyp9pk6sPlU8vjuarX2n/bkaS3ct1dY+uPXHoacKilqjZXau9Y9zK1HTQ485WHluCyv2Hsf8ao21w9jN5M3KevpWnpEzx3LQOy7WHRhww/xqHUdOj2F0YAI5UgDgZ6Y4z19a6VqjOatoaemX7affLODmJ/lkHqPWu0SR3djtHl8bDnqPWvNNNmLRtDJ95OPwrtNCka802OMzMjW7YO09RQr3OeSJliPlndjNY2vRf6O3HAGa6GUBY2HQ459q5zVFSKGdgzHzDuwTwPpVkI5azG55Y84+YGtCSJUyEU49xWTEX+1MqNtLcbgM4q6to0iku8kn+0XwDWclqaRehCyx/OHZlIUleM5PpVJpDkEHBBzn0rXjs1ml8oCNRI3/AC06L+PpxVOdY4GaLeh2kj5eh+lJNDZctLxJ4nkKj7SFAOeAR61YtZZI7wXCuCoHQHoawVk2TK6DOOxrV08xT3CoH2gnn6VjUp2uzpo1NLM0p9RNySQwbI+Ydx9D3qraambeZpYdykL88b9GHpUV7A9hch7dH2jowPT8PSoGKag/AEc+3JOeGpRhGxo5LodIZYdVgBgY/N/A55BI6e/1FZT6bJbszOpI9O9JZ2L7UXcCdny/XrWr/Zlw8Lku7ttzt3HrUyuti4zjszAMJlmCBc46+wrpracaZEhjUzSFMLzjn0x2FSw2McLIGRRGUPmAj7xI4qA28UuCicElUwenPH9amLc2hSkpaGNf3dxPOJLqVpW/uHhF9hVdZIlfcYzn1Bp+pOYrwY+V1PIHqKt2X2WW3WF1Quzbi+MED6+lW0lubwbS91Eaay8ciBCVQfeT+E++PWteRYr6D7TbLkDhgaw9QsDa2wlY5aRsKVHGP8irPh9Z7qKe1hlMZkXAbnjn2pSppJdiZNSTktGi6l3PGoT7y/3XHT8aak5dtyWrK6/dZXz/AIVNHaXtvYojqJZY3KnHO5e3+fate3tn8gFYw8mR8oOMc+vtWbXvcqdzJV/d5mjmLsGGRDdL5MbnlsE4rSZI7g+VDnyIwOBzknqa2ryaCP8A0fgyMCVyuRx71jaPcMmpywzgL5jZU+4/+tVx5eZISqTmm+xmXlsIEnY7hk9CMZHpxVGe1NvLJHljlQSVX73c/h710uvpJFKk0b4RCDIgz8wPBPrx0/GspLRJ8wQ3UbEZCl32g/7uea1ej0GpcyuzGNvuIw8Spu6l+SMZrS0Blj1GPHKTExspPbtUO8fY5YmgSQcbXbqmOuMfWrXhqzeXUkcAFUYY927D+v4UpO6HGLSk5G4LRX1Ixbk8srymevf8K0fIt7eTe8ixr/dc/qKyNR/0O6kktizuSQTjp3rmrmSZpfMmZ8kk7m71zwi3qxqkp681kdq727pIyXUEk4JMbDGQD/DWBFJPYaqJLgDcMlkXuPas2K/i2bJUBJPXFPsr3dciCUh4WOAG6r9D2/lV2kumxaoKOsXc6i/S31i0URyBmU/KR1Xjv3rDghntJMyqyqv8ajIx7+1QXSmF12lXZ/8AVsp2sVz+YxVg3V4ECbvMXssy5/UYNU6ifxERjyq0XoRXDi4hbkqVbPJzkU/SdPdtRtiyEru3lVGeM1ajhu52j3RW6qXwAsZPbPc1t2Nt9nbfJkTqclz3H+FJzFKainYsa5beZp0ohVQ2Oi/0rlrO6vJomgLnZGrHGe9dXeXcYTaoIJGcg964zVtUWVWhiBEjnbkHgCqnZy93qc9FvlsypMUgt3SQ/vJDktnOK3NBtbay1a1milDrcA8g5GRWJYpum8yYbkAAGenFaMt2u+BlwvkvuG09u9XBcpNR8xd8XjF7Bx/AR+tZVmsqmR4SHCISynuO/Het/wAWIJ7K2u4+VzyR6H/69c5aN++O6JnGDuCnGB3/AEqZq0jroO9Ez4nmjuyY5jEy8kg81Z+2fbJo5LslmjI3EKFyO/Hr71A4CXHnoN4BIKnqympLqzuRbb4Y2eJgCdy4Zfw/wrRaqyOflip80jS+zwagVMroiv0UfLg9jWdJcTWN15EDkRq4yx/xHaobCeBWVpwzEH7u7AIro54Le/sisSseBgsQT9CPzqYrXllqaYinGUVKKM2O6BlFwCsszDJ8zk/Qdq6i0ddT0+O4tV2zRODJHnniuHtGiiuPJuxtwcZrbhvf7OvxNE4kjIAyT29Cf61KtCXKzgc5xZW1aA2l8Zoxgbw68YA708qGu7iOV4kVh8ylu/XIz1q/qLrqiCYbY/XPcDkj/wCvWa0YNgHmjV04XzUPzoPf1GOlaRfVHXC0omdKPJ1VCp4cYPGK63ws+24uEJ4IBFcpdpH9ptPIbcuSM+9db4ajKmSYr14FbdTmmtDSuJR5J3Vy2rMTCc9Dk4zXS37/ACkYwDXMauCykHj3pmZzqArLvHGDW8jKUUNj5hwc4rKSLqPWtKwKGxBZSzDjA9qzmXAikjjO4ZJPpjOKqtbxleDk9uK17Py57h0K87e/WqWoWTRSNsPA5xUa9CZTs7GZJHtB45+nSqoZ433xkqw7itdcTR7Tw2Kz3yrEFeRxirTGpXLMN9c3kiAHJAwYz29/pT2sblCX2jA53A1muJFPmIyqVIxg81qWeo+aohnOxj+RqJxcVeKOilU6MuWmpSRXUXmsJMsFwRwOOua1bnUJ7LU1ViPL44zxWNKqxSRyqBjpg9AeoNaLsLtrYzRnc2FYjoD6VhJqUTblSdy/qV25gWbJEZXJHqe1RaLL51uUlx5q7iQOCFP+FRXt5EJRbLEW2nGTVWSZ4JI5IiI5F5BHahPqTFW0HeIbAb1cHLH+LHb1P48ViKk9tMJVBU4BGznHtXRpqsM6H7XEYtvAdfmH1x1FU5WhXe0Evyseh/ng1bmdEIshuLiS7sYldVAX0XBrV8H2odpXkwEUcdsn6jpWZFZz38gEPTHJbgEVrzyGDSjZLF5Mkgy+DyRn29alyvZDnonFbskvtdhtLiRbY737yv8Ad/8Ar1ntq9/9sylyrM67sogQf/XqldwZRTGTwuW3fzqi6zoxEisq5wTjpSVPQcI04vVHTW+rmOcyXUKzbgFLrweO3oetPu4DdM9zAdyKBhVGGQ+/vXLytLHEjLlQwyMHhh61q6DqUkN15UzMEf5Gx70uRpWexThB+9T0aLn9ovIm2f5xjDH1+o7VAJIIMukyqR90Ko5/wq9qGlqLlFtIWeZ1LebuOMf7Xr9KWz05XmQvEfMTl1XJUH0zSlzLqYxrU2tjHRFlzshmZRz02gc9ya2FsmtLa3uxJ5Ww4MKjj8/Wtlbe1SQMoCs42lfX3qlq1tJHZEMzTKGLBhgEe3FJ3syHWcpJFWyiF3ZiVSyvubLHkH5jwf0rLv4kEswktyrF8I+cg4Hzc1peH7pFzbngkkpu4z6j+tWL2yKXglikBWQEFGHAY966Y2cFYbbjNpnJNp9y6uxUlYkyCR1HoPwz+VUFDKwbtnrXRy74iWUcOxVo2PC8nofxNZP2VvM2Rgu5yoCjJ+tCl3Ls4vQ6DQIYdQ86EAHYodSeTnvzWsbIQlvMK7SMKWA+U+tZ3haMaf8AaJLhQsu3AB4IFU7vVJZbzzXG+NHG1Qc4BrDS/LHcionObfQ6y3t4wcqRz0YdKdcvvB8hkdl4IBrD/tyGMtHB87/KI9mTnIHeppdQs9OMkrgh2HY8H6Vo3y+6c/snuU7mVzen95mMAhl9Grjr1jJfPEn3i3J9K2ru7iUS3avnzDuVPSsW0USyySkAuWyeelXSXVkz93RFyOT7P5S7dxJ5JGaVpwkmT0zzTJGYKQOBiqM7nbjdk1pYzudxo11FeWkmj3Ljc4Pkk/xD0rAlSawumVspLGeoqtpVy0qoFk2zw/dbviulk8nxDb7Tti1KMYIPAk+lTKNzehVUHZ7MoaRqOmRxPHcxoLlifmkUBGHpkfd+tE1jHOVudHuDvBybfzBuU+2TgisySzEMskVxGySDj6GmJaRLLGQWOeoGODU8ytYqeFcpcyYmqLDHOqXELW1z/wAtAuCB6ZA6fhTba/e0fMFwrZ9AR+GDWt5Ky3H2dSrbjwjjoewz/Wom06Nj/qdp3bPlPep57qzRcFOn1M+4V765ADRyM/yjjn8zinz2H2adPs0zSRMPlPTJHBH51paLZb0u7pWVDDhVySevuPwpUMFrbrZ3KuZA5aTa3zIcdRj+VW72MU+apy2uEU03kRO37+MqVkRVHy/l0OKiWeEWMscanJbnnBI+nSi2LR3KG2ucAZ8tscnvggVBKXkckRfvZDwF7nvipTZ0uKirIr2cH2jUcoBheBgdTXf6Va/Z1VNx2onIx/Eeh/n+dY+jaemnQCSZf3zfdU8ZNbWnSkTMrMpL/wB2to7nDUfNexBejd061gamhMe7rXT3duVBYcisS8j3KQBWhic2oAp1m2xZo+jbsg+xpZF8uVl7ZqBpFhuVdxkH5eKiWxcdxILs2eopcEFgjfMueWHcV0N15d7brcWriReoI/kR2rn7m0M3zgMuegIqKCK6s3LwOyk9cHg/hUMmcOYvS25DGWNcDow9KpXYf7Q6og7cn1xzVtb+95laCJgg+c4IyPSnyQhi0kIYbxllYcqfTNTza6hCDTMoQckdfwqnMcuQnbjjvW6I4/IkaQP52PkVRxn3NZzQErl12t6A1cXbVmjV9BlveOMRXHKE8MTyK6G3vEjtsSKWHsfSuZeMJncMY9au6dqEMeBcH5Qc9KicL6xNITsuVnQXcjbEkhVHlYZ5HQVkSebcXALk4xyR0ov7qGdo3t5vkxgBe1OCXTQCQABOhBODWTTibw5WrixTQLLMjNxGv8Q6mtvTLCK6twl1Kd2cjy04b/HFY0LRO+5uQOG3Vs6XrHmTPCY8RgbY9oGAff61DeuiL5Gk9SeCNLQYUiSVeNwOAfSoYC1zqEqthpAnG4dRzVDW5ITeKSkkcyjqjfKPwqG0vGiuwyOWZM4OfvDuKI6aiinfU0/EFqII4UxjcSufT6VizRGGdUVWGCNwbHP9B1rrJZLfUbNWGTwQABnB9x2xXPz25hbZIAwQg7169K1nvfoaU7tWe5nyQGOMMy4Zj/COD70WSYuYgCdzMCfQ81YkmdY1Q8Lg54wTWno2lLK0c04kROxxioctDRe5qzq4pEaKbzGBiGGDL8uOK5y+115JmhtpCkZ4LhfmPp/nrV3UFYzLaQSAo3Xk8KOgJHviuf1SBLaMl8xkNgFfr6UJSmveOelCC94refNMxQvIzZ4JPap49Y+ykL8+NuDzjJ/lTwY7eREjcTqH3bwflYMB2P3T6+9T31hDLp01xEgZkO1kU5xjqf5U+SLdjpdZ21WhDDLDfxs0SFLhBu2qeG9xVi01mcoVkj8wD7zngrj371gQSNaTK0Dnd2OK7C30+KW2F1sKRumW9j3/AFzUyTjsKUoqKbWjMya+tpFACOAD02A/1qbTbVjLJJDG8bf89Hwdo9h6/U1fXREeTGNuQCpPPNQ69cS2DosSsiv8xAHt0qfetcy9opvliaElpFLpm+L76KQ2epz6/jXJxWB+1neQqluc9RXUaVqUVxbrEp3ycbiRgnJpupWMcpLRsqyYPyjqRQ1ZXW/UzjJxlaRl2syRYsbV48HJZgMt9Se1YOshbadyx3OOBznJrUYR6TbmabBnPAHp7Vgsj3c5mmPLcgelaUo3fN0Jq1LaIqJJLPIocMwHStOFEiyzqwLAA7RT4zBbY3Hbz3Gf0p4dZshMEGuhs5G7bsqTMNuT69zVGQtz93r2q7cW5jXGDsz24prslyqW8UIV1ztZmAJH+NNCumUoXe3mWVDyP1roLa4juVWWNzG6n7wOCprn9vzMF3NimxTSW8m+NsH9DVNXDY7b7fb3cYi1iLB/gu4hyPrVe40O5QebZsl5D2aLk49xWZZ6rHONj4VjxtPQ1oRZR/MtJmgkH908VnKCe5tTryhtsUSJAzbsqwHIbg06G8eLK5OD175ra/tC9KhbqK1u1HeVcH86a01s27zNEGT/AHJMc1n7M6Vi4vdGQbu5hklNvNJAs4G8JxuI/wD101N2QIxuZTuz1JNbO6xPC6NIfTdJxViO6kX/AI9tOt4e2Scmq5W9yPbQWqRnW2mXl5IJki8rJyWPC1pwRWunt+5Iursnluw9vamutxdNm4mZx/cThau28UcQwqhT9MU7JGU6sp6dBPNyxeQ73bvgkD2FLBdJHcoeRng4U4/SgygthGHXvk0hH70M0uBxxjpQZm4rhhis3UrD920sQ9yBTNJvBOSshw46VrD+6enrW6MWjzy+QiQsRWdcBZCgYkDPJFdn4g0gMjzRD5T94Dt71xc0ZiQxjnHSpaGmbmnxxSWpZVOc/Ng9TVe7EgdhCuFxkk4Bqrps5WZBuYI/oa3xFbm2kYAmV1+XAyCc9M9j9ax2Zva6Mg20ttpwvlEcysdq4fOPrRERJH5sjbSwG5c9Ks29tHDIVA2u3JwKoXkpMTLyQOp6UldjtyjJ1uPtIjt0LKQAFxkk05ovlJ5JJ5xViwj/ALQjDKCqooVmHr6U68hnifG7aKG/IxdRJamNews5JYMWPc1A1k8NsskpCFz8iHqR61tRb1O+RiwzgL/eNVLjfNOzSEluw9B2qoyewlLmZisCgzyKm+3zPGsTuSFOc1Pc2uJWwdyA9R0NQ+QpHAP1rW8XuV7yehbkieKBW80SRS9+2adaXEUcoYAxydM54NVYzLbqQh3IfvIw4NXbS4tGiMTRKjHqDzmsZrTubwqdye7b7S4cZD4wajhjKvu8wLtIJJHapAoilEg5iPBH92lkH7oCQbo2YAkD3rKL6G0npc1ceSRL5hiZiVDKeox3qPzWnPlrOrlgCPlzxUt7blLUESBfmB56YpNMRYZhtCBGGS471Mo2Qo15bDv7MSODzZXBZTyW6D6Ctay1CB4ZFct8ozleo96y9SkV0McLyKFPLgdT6imaTZXEchKkNEV2scf5xWUVd8zZpJ80feLEc6W+rxupdlbKkt3J6Vf1e0e4sJSE8xCgIQnLKw7j9MisPW5JIHChCy44IrS0rWybeOO8OJNufMPRvr6Guik+VWkTKLmk47nJ28eJJY1BDLnK9enXHvW/YapKyBfKWRRww2/NjGM/0qa906KTMigmRmVtycDHfkfhVJrN1cKilf4cv1Ptmm5K9zZbWZm3G3znaINsHTPUGu4sy1vpFurEjamW3Luz61zlvFbRSI7Pvd2wCo4rWGv2EYEMcrEKcOJM8n1qG+Yzq7KKNRWa7WN4DsaJsFTyCKbdm21ORoLgOHiHYdKq/bIryaKewdIipLOpOBJWVfzy316xgjkjcDDMDgYqH7un9MzjC7vt+huiOKyZDZwo5JwSo+YHFVo40iE9zPJmXGCp/hrEtrz+ygdyHcSS0jt+lQahrq3kCxRJvmYYdh0/CoUZTlotC5LlW5RuXkv7tpWJ2AnZnpinC1CHBDNzVy3gjRADHke4qSQAMNiDB4zjtXYtFZHK9XdmJqQIKnZhem4djUVvIUI7fTg1sXQSQNFLgKV657/SsSVfIbbksOxxVbowqR6luR3kU5fcPSqUsZB4zu7Y605bkL6fhUrLINsmAD2XPNLVMxTsyKO3EQYux3AZwOg/xqq5Rx+7zubqPf2q2ZHmiKrgZ6k1WMJQ5B59q0i+5oncgKFWIYEEHGDVq3v7mDG19y+jc0wqWYnAGTnApVUBhkEg546Vdx2NSHXiABJE3/ATVtNfgPGyXkegrBWPnOSeemO1WFhIxwenFQ7FJG0usxsfkicn3IFTw3s0rgKFQN+dZMMe0jnr2rZ0+AH5yfudqhlpGzA6omXAGfU96nR1KbgB9cVDArZO5Rxzk1KysFLRsAT0GODUopkRZTncjDnpmoGkIOWUBM8MauSoTHuVMvwTuOMVClxIQQ7pGQOoFMkpWEoWRJAcKeprpYpEkjBjcEj3rirGXrGTjPIrb0thuZWkKuRge9aoyZ0AXepDAEGuF8T6SbC5E0Q/cyHj29q7KN5I/vcgU3VrJdS06WFSNxGUPoe1UI8xt3xN5edpJyh9DW9aXrypscqpTgjpXPXETwykMCHjOMe9SSXG4ow4z949f0rKUbmsZWOiESCfz3ILkY68VXuXtFRs4Zj1AFRwGJ1Utcl2A+Uf/WqlqDfNw2F9KzUdTRy0Oy0+xhh0+NBFsO0Oc+p9aoXkDSTEZXbnHAzj2rXsbuG40+KSKQHcg4yMjjpVXUJbeIK0k0cag5OWH+TVqxwu7ZhLE0l1EQvyLzj0H+TVCfBnkdSCgGBjvirt3fpMDHZbkjYYeRhjcPQelVlgSIbWfG1yvljBPTk/T/69GlzanFrVlZ1ja2WVJVlL9VA5U/Smiynnt5WUNGsS7ic9a3beCCEB5kkidAX2OnyMOzY78496LkQrboUuELMMeX5WN4z0wPf370o+ZtLyOXWAxICcnIyCR1+ntUMkaHnjJravmN0Q8m0beABwAPTFZ5g3sFjXcTwAKq+txWK8V1LbhlzvjIwQa0tPuSYwPvxngjPIrMdNrbGPJ4xTCHhYuh47j1olFSHGTjp0OryL9AyqVdTyH7dqkubYiFYbfauwdOlYNrr7RACSLd9KdJqn2liUfb/ez941g6UkaRmmzWsvtMMwzjC9s5yakvvELx3QtogIhwCyjNZKMkmDHOS2OoPSonjmAyyCVh0b2qYpJm7VzdintLqZG+WVG4G7g59adNbiIMyRsUOSBnOK57zZI4w3koR368Vft7pLthFJLJHuIOQ+Mfh3FU4/cJJ30B22RNg7k3YOxug9xVyLTSrLIU3LwNrcjJrPOnvBdISrIhYKx/vD1rr/ALRaYt7eQrlyAGDYwalqKWhUpVOYx0vZ7KyWIQwyXJOQD0AB6fX2ojhlndprqzJLtuZ09D14pur6ZKmoC6bdJjow4H6dKsaXNeQvnzQkOORtyfzqJ1FFWNIKycurK0VlbWsrTOssa44ArbjFpZ2TTE4jZd2W61QudUle2uGvFjJj5Qg81kzmTUtgMv7kYwM8ZqIpzlfoTVfu6lDUJ5tVu/lXZAD8oPU+5rY06EW9t5flqx68Cp7LSIozmTLewrTBhjCxBvLcvsXIwGOOxrpbSVlscnqZggmmjYhtpiwCrdRnof0qKZDJbiNd/DliN2QT/StG4t44LhpH2mToxHf2qp9vWEPC8SFZD+7cnBHHp3p8z+yK19zOaM2ix3DP5ci9SwyPTv1qrdQqD5rEYHJx/wDWqWCG5uLl5ndghfKoVzkCi5EoGXbCnACBcg8dPatCHoZMsKC4V16YyMUS3O1Tn5nAwo9KvNb+bGAsaptzVf7IpjPyhX3c/SjrqZuF3cgsyrQ4b7w71MYtzhc9arAfZ5drZ2nuamEuGVhyO9JrW5lJWHzWvlMOPlNRrAASQOoxV+WZJ4gD97qMd6YqAtkg4Hamawd1qVxb4Ix0wc81ZRFUYQc+9SrETxjGTwM1ajgICsMEjqGHBFFzSxFDCXPCjmtewtz/APqPFQQ2+A7bcc8Ac4rWhj2RBcgHIqWykJ5qrwSq56bjSG4EykpIQo7gEA09o4WYyNsBxyxAzVWe+t48gTRK2MAEjOe1AFK8vDGxjF3HGx+5uV2/l0rL/tbVbG5xO29X4BZcq36VfupE4aVbeXJyska8n2OP51oaNE99drKVZLaLkIWJ3GqSvoJu2pgxkqwI6itZG4Vgaxx97rxWhbv8uKsyNiHVZUi2uA4xjmtmylWSMMvGe1ct1YDtW9pUm2NQwGCcA00xNHL+L9OMGotOq/u5/mB9+4rmXHlEEjK559q9W1Oxj1KyeBxhuqH0NecXtu0FzJbSpiRDtINNgmQQSyQuGjc7TyCBnBomkedzhSCOufWo4i0EgjJIUng/0oczwzlkwT2/2qmxd9AS2dm+8cj0q7BYpuBbluvNT2rxNGJWKqG6jjcKvC0SWMSCQ7MdqzbLUSu6Botq4x0yKfYxTW8sb243SplsldxI79fanxW5Ty5Ybh9zg4IX1HQ1OsO7TpbiK733UZIEa/MeuPrU8yiVa4+WV7vzpIZpGDMJGQr90g/KvPGMA9KyZbg3k87RoroDt24wQfXFW7C0nuftH2lp4OnKjbnvVe2tbm01GSZldCDu84nmhvW4JWViMPGpy7A7h9PwJPeoG8uQjGTzjitG7052ti7HcJGwMc/nVCO0a3llJQmMHjHNWrGHO3KyE+yoZFMilk56dz6VVa1cjHART1HQZ7VfMbmARoqq394/eNNSwWAbpGXfjnnOfwovY0tcyJbfB6H8qiaEA8VqRl5y26PjscY/A1FJEpJUZBqlJiaRWtrqS2PKhl/Wtiz1CCVwScH+7ismVNn3x+VReVzuUEe4qZQjPUqM5RNvU8bkWMlVk6ECo4tPV4/mkJf3qhDfzQfJKN6+ner0U8cw3Qyc/wB09axlGUVZG0KiZoW1xLaJ5U582LGAG7fSmHU5o9Sgfqq9VIzkYqETeagiYgMpyM0+MP8AawjxMQR1A6VitHdnSpX0OospIL2MyblIQ8mMEZPvVfV9TgsUJZRuIwqL1NVl1WDTEa2RACBnaOpPvWOLSW4lM0oEkrnrnpThDmfM9EYVJWehVVLrVZnDIAHOTtHIX0zXQ2unwwWqxRFlO7cxzyTUVjAsIMTGJ5GyDgElfTFaNvE4kMkamMlSpXOA1dD7Iy16ih4mcoZgGAxtBHH4VFfxRJEiSQNNGTuDr8w/+tSXdpH5BuRERKDgGP7xPp7/AI1jr/aEBeG1umePduCsvP1x1FJR0Im30NFJROpaGMlo/lMZHtVe704zyKS7DCYVW7e3+fSrFhJfB3e58sFlAGxcE/WnXUsm3I3swOMACmhRva7M623Qx+VHcGaZTjCjgDpzT5J/sVpN5mxomI5wSQfardykS3LvbxyAMACztjP+FQzGNkZJygVweM/eqmk9xq+5RcLLAjI7FXGQR1pnkq0SHBjbGG39/pUjm2hjGw7Qo4xyBUC3XmZKYI7sR1+lUIZPaxtGN569xVb7KvlkrIR6Gp2eNsv09QeOfWhZYxywD+mRRoJq4ttEGwc5Ye2KluFMUJ253Y6sMfjURu0I2qpA9FFRO7yMAuQAuOeopdQSSWhctZowQ8kgK9c96m/tFS5SMB/X2rNVAAA7AKO1PLpGv7tcn1FAy9JqVyIwEQADnJ4qnJqF80gZGY47gnFCrPMBuU4/LNSraSueirn86pRfYlyREC0rFpSSST1OaUQKzHAyewq1HYPjPU44HrWnZ6czxIdoRyASnUfSmoEuaItK0hpZF835U64B5Pt7V1drDFCu1Iwm35cCq+nxpGu3DKwxkkVcDckn64qkkS2zz512nHep4GxxTrpQH4FMi60ii/E/HPatfSZt37luhPWsWLpWrpPDsR1x/WhAzchkydh/AmsfxNpSTw/bY0/exjDY7r/9atVjiZSKtEAggjINUSeVzW4ZiO1Q/MMJJ1H3SehrWukVbmZQMAOQPzqjMisGyM5qGikUpEJG8FsqccHn6VqafawTgmGaUO2NyE9Pw71jqSJlwepINWJSYpGMZKnbng1LvsWrbnT20YRVVJWKZycjOcVbXyokE8ce5ZD94YBNZWnzSGGIFzjAH4VaUmC4ZIvlU8496ys7ml9C5EE8+Z4omLSRkOQ3OOBnH6ZrL16SQ3SFZJZFRup5IAHGcfhVo/PegtyQOD+NW7lVVCQADTvbQVrmHbpfXGwzSvEgA+bGM8elTl4HxFGzMBn5jwMg461NGxa5SMnKkHirCxJDC6xqFUE4HYZoFGKjsZk0jxsrGMyEAqgQZ69aSOJ9w2xuCwwat2vz6ZFIwG7aRnp0JFVw7BfvH7xHX607jIZV5Pyupzg5OCfpULw4+Ypwf7zVqWkMclzCHQMGcA57ikuUU6hKu0BVOAAMACn0uLrYyHth3CkfWopLdcHn3wDWubeJSWEa5PFVpkUHgdeTQBiTIC2WJJ9TVd4yGyCQa1ZANucVXmRd2MVaZLKyXMinDHdjoe9bmk6s0c/mSQlxj5eeAayliQ4yvSt3SYImQsUBI6ZqJqLWxcJSRLaadHcCW6lV2kdsnjPJrYjgjhQBlUD9abEcRgDgY6CoLx2RE2kDLc8VluWWvtECSNhDuABzt4/Oql7qDwSqpKsjDOMc/nSNNJ5QO41iXs8jxFnbcQSBkVUWmS7rU2kv4oYnU5cl/m8vnBNQyahYxHeud+AME5OM1zAuZwrxiRgkhG4DocdKWNQVJPJ+tactiea7Ohm12ADEUf51UfWLhzhEAB9ayyBtzgflQgBkBPJxRyoXMy5PdzzLh2UjOR3xVSVGkZWkkOB0GafJ0qButVFEtj5XXG0dPYUwMxG0bwvpmrsEMZtySoOc9atQxIMfKOtUokuZjSXKxfKqc+4qSCOa6UPkAYyMCnX6K1/tI4AOB+Naegj/AEOP6P8AzoskO7aK0WmuwzuYirEelrkZzmttVA7U9VUsMjvVpGdzIXTlBPHbsKmhsla3XjqOorWVVyOO1MhAEC/U0CKsFqCg+XpUy2w35Az7VatwNp+tTbV9O9MCqlplFIU9eeccVoQW2CGxipolBJyKlX7zD0bA/KkMAAH5HUc0qEFgT1GRTmAVlA6A4pH6UxH/2Q==" alt="Heart-shaped pizza: a heart-shaped pepperoni pizza with melted cheese and pepperoni slices in a heart pattern, on a wooden board" />
+      <p class="photo-caption">A whole pizza shaped like a heart — cheesy, easy, and fun to make for someone you like.</p>
+      <div class="recipe-video" data-video-url=""></div>
+      <div class="recipe-body"><aside class="ingredients" id="heart-shaped-pizza-ingredients"><h3>What you need</h3><ul><li><b>1 can</b> pizza dough <small>(from the fridge section at the store)</small></li><li><b>half a cup</b> pizza sauce <small>(from a jar)</small></li><li><b>1 and a half cups</b> shredded mozzarella cheese <small>(one bag)</small></li><li><b>20 slices</b> pepperoni</li><li><b>1 spoonful</b> Italian seasoning <small>(from the spice aisle)</small></li></ul><div class="shop-links"><h4>Shop this recipe's ingredients</h4><p class="shop-note">As an Amazon Associate, Thomas's Kitchen earns from qualifying purchases, at no extra cost to you.</p><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/02KWLAqY?tag=thomasskitche-20">Salted butter</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/01IGr8t9?tag=thomasskitche-20">Granulated sugar</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/079I4K3h?tag=thomasskitche-20">Brown sugar</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/0dV23TAG?tag=thomasskitche-20">Eggs</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/07E6IGCH?tag=thomasskitche-20">Vanilla extract</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/0eHLHC7T?tag=thomasskitche-20">All-purpose flour</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/03OOfP2K?tag=thomasskitche-20">Baking soda</a><a class="shop-link" rel="nofollow sponsored" href="https://a.co/d/00AUGAwc?tag=thomasskitche-20">Salt</a></div><p class="help"><strong>Also grab:</strong> a baking tray, wax paper, a rolling pin, a knife, and a spoon</p></aside>
+        <section class="method" aria-labelledby="heart-shaped-pizza-method"><h3 id="heart-shaped-pizza-method">How to make it</h3><ol class="steps"><li><strong>Heat the oven.</strong> Turn the oven on to 425 degrees. Lay a sheet of wax paper on a baking tray.</li><li><strong>Shape the heart.</strong> Roll the pizza dough out flat on the wax paper. Cut it into a big heart shape with a knife — cut the top with two round bumps and the bottom into a point. You can use the extra dough to make a little breadstick heart on the side.</li><li><strong>Sauce and cheese it.</strong> Spread the pizza sauce over the dough, leaving a little edge all around. Sprinkle the mozzarella cheese all over the top.</li><li><strong>Add the pepperoni.</strong> Lay the pepperoni slices on top in a heart shape if you want, or just spread them out. Sprinkle the Italian seasoning over everything.</li><li><strong>Bake it.</strong> Bake for about 15 minutes, until the cheese is bubbly and the crust is golden on the edges. Let it cool for a few minutes, then cut it into slices and serve.</li></ol><div class="copy-row"><button class="print-button" type="button">Print recipe</button><button class="copy-button" type="button">Copy recipe</button><span class="copy-status" role="status" aria-live="polite"></span></div></section></div>
+    
+  </article>
+  <p style="margin-top: 40px;"><a class="jump" href="../index.html#heart-shaped-pizza">&larr; Back to all recipes</a></p>
+  <footer class="site-foot">
+    <p><strong>More from my kitchen soon.</strong><br>I'm adding every new recipe I make, one good dish at a time. &mdash; Thomas</p>
+  </footer>
+</div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.ingredients li:not(.ingredient-group)').forEach(function (item) {
+        var ingredientText = item.textContent.trim().replace(/\s+/g, ' ');
+        var label = document.createElement('label');
+        var checkbox = document.createElement('input');
+        var text = document.createElement('span');
+        label.className = 'ingredient-check';
+        checkbox.type = 'checkbox';
+        checkbox.setAttribute('aria-label', 'Check off ' + ingredientText);
+        while (item.firstChild) text.appendChild(item.firstChild);
+        label.appendChild(checkbox);
+        label.appendChild(text);
+        item.appendChild(label);
+      });
+      document.querySelectorAll('.print-button').forEach(function (btn) {
+        btn.addEventListener('click', function () { window.print(); });
+      });
+      document.querySelectorAll('.copy-button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var article = btn.closest('article') || document;
+          var title = article.querySelector('h2') ? article.querySelector('h2').textContent.trim() : '';
+          var ings = [];
+          article.querySelectorAll('.ingredients li').forEach(function (li) { ings.push('- ' + li.textContent.trim().replace(/\s+/g, ' ')); });
+          var steps = [];
+          article.querySelectorAll('.steps li').forEach(function (li, i) { steps.push((i + 1) + '. ' + li.textContent.trim().replace(/\s+/g, ' ')); });
+          var text = title + '\n\nIngredients:\n' + ings.join('\n') + '\n\nHow to make it:\n' + steps.join('\n');
+          var status = article.querySelector('.copy-status');
+          function done() { if (status) status.textContent = 'Copied!'; }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done).catch(function () {});
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = text; document.body.appendChild(ta); ta.select();
+            try { document.execCommand('copy'); done(); } catch (e) {}
+            document.body.removeChild(ta);
+          }
+        });
+      });
+    })();
+  </script>
+
+<script>
+
+/* tk-features */
+(function () {
+  var FRAC = {'\u00BD': 0.5, '\u00BC': 0.25, '\u00BE': 0.75, '\u2153': 1 / 3, '\u2154': 2 / 3, '\u215B': 0.125, '\u215C': 0.375, '\u215D': 0.625, '\u215E': 0.875};
+  var AMT_RE = /^(?:(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|([\u00BD\u00BC\u00BE\u2153\u2154\u215B\u215C\u215D\u215E])|(\d+(?:\.\d+)?))/;
+  function parseOne(s) {
+    var m = s.match(AMT_RE);
+    if (!m) return null;
+    if (m[1]) return { v: parseInt(m[1], 10) + parseInt(m[2], 10) / parseInt(m[3], 10), len: m[0].length };
+    if (m[4]) return { v: parseInt(m[4], 10) / parseInt(m[5], 10), len: m[0].length };
+    if (m[6]) return { v: FRAC[m[6]], len: m[0].length };
+    return { v: parseFloat(m[7]), len: m[0].length };
+  }
+  function splitAmount(text) {
+    var pre = '';
+    var t = text;
+    var pm = t.match(/^\s*(about\s+)/i);
+    if (pm) { pre = pm[1]; t = t.slice(pm[0].length); }
+    var first = parseOne(t);
+    if (!first) return null;
+    var values = [first.v];
+    var rest = t.slice(first.len);
+    var rm = rest.match(/^\s*[\u2013-]\s*/);
+    if (rm) {
+      var rest2 = rest.slice(rm[0].length);
+      var second = parseOne(rest2);
+      if (second) { values.push(second.v); rest = rest2.slice(second.len); }
+    }
+    return { prefix: pre, values: values, rest: rest };
+  }
+  function fmtAmount(v) {
+    if (v <= 0) return '0';
+    var whole = Math.floor(v + 1e-9);
+    var frac = v - whole;
+    var fstr = '';
+    if (Math.abs(frac - 1 / 3) < 0.04) fstr = '\u2153';
+    else if (Math.abs(frac - 2 / 3) < 0.04) fstr = '\u2154';
+    else {
+      var e = Math.round(frac * 8) / 8;
+      if (e >= 1) { whole += 1; e = 0; }
+      var map = { 0: '', 0.125: '\u215B', 0.25: '\u00BC', 0.375: '\u215C', 0.5: '\u00BD', 0.625: '\u215D', 0.75: '\u00BE', 0.875: '\u215E' };
+      fstr = map[e] || '';
+    }
+    if (!fstr) return String(whole);
+    if (whole === 0) return fstr;
+    return whole + ' ' + fstr;
+  }
+  var UNITS = ['pound', 'cup', 'tablespoon', 'teaspoon', 'ounce', 'quart', 'pint', 'egg', 'slice', 'can', 'package', 'clove', 'piece', 'serving'];
+  var NOUNS = ['egg', 'onion', 'banana', 'potato', 'apple', 'carrot', 'pepper', 'tomato', 'avocado', 'lemon', 'lime', 'cucumber', 'zucchini', 'mushroom', 'peach', 'pear', 'orange', 'breast', 'thigh', 'mango'];
+  var ES = { 'potato': 'potatoes', 'tomato': 'tomatoes', 'mango': 'mangoes', 'peach': 'peaches' };
+  function pluralOf(base) { return ES[base] || base + 's'; }
+  function fixUnit(rest, value) {
+    var m = rest.match(/^(\s+)([A-Za-z]+)(.*)$/);
+    if (!m) return rest;
+    var word = m[2].toLowerCase();
+    var base = null;
+    for (var i = 0; i < UNITS.length; i++) {
+      if (word === UNITS[i] || word === pluralOf(UNITS[i])) { base = UNITS[i]; break; }
+    }
+    if (!base) {
+      for (var k = 0; k < NOUNS.length; k++) {
+        if (word === NOUNS[k] || word === pluralOf(NOUNS[k])) { base = NOUNS[k]; break; }
+      }
+    }
+    if (base) {
+      var want = (value > 1) ? pluralOf(base) : base;
+      return m[1] + want + m[3];
+    }
+    var m2 = rest.match(/^(\s+)([A-Za-z]+)(\s+)([A-Za-z]+)(.*)$/);
+    if (m2) {
+      var noun = m2[4].toLowerCase();
+      var nbase = null;
+      for (var j = 0; j < NOUNS.length; j++) {
+        if (noun === NOUNS[j] || noun === pluralOf(NOUNS[j])) { nbase = NOUNS[j]; break; }
+      }
+      if (nbase) {
+        var wantN = (value > 1) ? pluralOf(nbase) : nbase;
+        return m2[1] + m2[2] + m2[3] + wantN + m2[5];
+      }
+    }
+    return rest;
+  }
+  function scaleText(el, factor) {
+    var orig = el.getAttribute('data-tk-orig');
+    if (orig === null) { orig = el.textContent; el.setAttribute('data-tk-orig', orig); }
+    if (factor === 1) { el.textContent = orig; return; }
+    var parsed = splitAmount(orig);
+    if (!parsed) return;
+    var scaled = parsed.values.map(function (v) { return fmtAmount(v * factor); }).join('\u2013');
+    var rest = parsed.rest;
+    if (parsed.values.length === 1) rest = fixUnit(rest, parsed.values[0] * factor);
+    el.textContent = parsed.prefix + scaled + rest;
+  }
+
+  var articles = Array.prototype.slice.call(document.querySelectorAll('article.recipe'));
+
+  /* ---------- scaler + cooking mode + favorites, per recipe ---------- */
+  articles.forEach(function (article) {
+    var ing = article.querySelector('.ingredients');
+    if (ing) {
+      var h3 = ing.querySelector('h3');
+      var row = document.createElement('div');
+      row.className = 'tk-scale-row';
+      var label = document.createElement('span');
+      label.className = 'tk-scale-label';
+      label.textContent = 'Make: ';
+      row.appendChild(label);
+      [['\u00BD\u00D7', 0.5], ['1\u00D7', 1], ['2\u00D7', 2]].forEach(function (pair) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'tk-scale-btn';
+        b.textContent = pair[0];
+        b.setAttribute('aria-pressed', pair[1] === 1 ? 'true' : 'false');
+        b.addEventListener('click', function () {
+          row.querySelectorAll('.tk-scale-btn').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          var factor = pair[1];
+          article.querySelectorAll('.ingredients li:not(.ingredient-group) b').forEach(function (el) { scaleText(el, factor); });
+          article.querySelectorAll('.quick-facts .fact').forEach(function (fact) {
+            var sp = fact.querySelector('span');
+            if (sp && (sp.textContent.trim() === 'Serves' || sp.textContent.trim() === 'Makes')) {
+              var strong = fact.querySelector('strong');
+              if (strong) scaleText(strong, factor);
+            }
+          });
+        });
+        row.appendChild(b);
+      });
+      if (h3) h3.parentNode.insertBefore(row, h3.nextSibling);
+      else ing.insertBefore(row, ing.firstChild);
+    }
+
+    var method = article.querySelector('.method');
+    var stepsList = method ? method.querySelector('.steps') : null;
+    if (method && stepsList) {
+      var cookBtn = document.createElement('button');
+      cookBtn.type = 'button';
+      cookBtn.className = 'tk-cook-btn';
+      cookBtn.textContent = 'Cooking mode';
+      cookBtn.addEventListener('click', function () { openCooking(article); });
+      method.insertBefore(cookBtn, stepsList);
+    }
+
+    var jump = article.querySelector('.jump-link');
+    var slug = article.id || '';
+    if (jump && slug) {
+      var fav = document.createElement('button');
+      fav.type = 'button';
+      fav.className = 'tk-fav';
+      fav.setAttribute('data-slug', slug);
+      var renderFav = function () {
+        var saved = loadFavs().indexOf(slug) !== -1;
+        fav.textContent = saved ? '\u2665 Saved' : '\u2661 Save';
+        fav.setAttribute('aria-pressed', String(saved));
+      };
+      fav.addEventListener('click', function () {
+        var f = loadFavs();
+        var i = f.indexOf(slug);
+        if (i === -1) f.push(slug); else f.splice(i, 1);
+        saveFavs(f);
+        renderFav();
+      });
+      renderFav();
+      jump.parentNode.insertBefore(fav, jump.nextSibling);
+    }
+  });
+
+  /* ---------- favorites storage ---------- */
+  function loadFavs() {
+    try { return JSON.parse(localStorage.getItem('tk-favorites') || '[]'); } catch (e) { return []; }
+  }
+  function saveFavs(f) {
+    try { localStorage.setItem('tk-favorites', JSON.stringify(f)); } catch (e) {}
+  }
+
+  /* ---------- cooking mode overlay ---------- */
+  var overlay = document.createElement('div');
+  overlay.className = 'tk-cook-overlay';
+  var panel = document.createElement('div');
+  panel.className = 'tk-cook-panel';
+  var closeBtn = document.createElement('button');
+  closeBtn.type = 'button';
+  closeBtn.className = 'tk-cook-close';
+  closeBtn.setAttribute('aria-label', 'Close cooking mode');
+  closeBtn.textContent = '\u00D7';
+  var countEl = document.createElement('p');
+  countEl.className = 'tk-cook-count';
+  var stepEl = document.createElement('p');
+  stepEl.className = 'tk-cook-step';
+  var nav = document.createElement('div');
+  nav.className = 'tk-cook-nav';
+  var prevBtn = document.createElement('button');
+  prevBtn.type = 'button';
+  prevBtn.textContent = '\u2190 Back';
+  var nextBtn = document.createElement('button');
+  nextBtn.type = 'button';
+  var doneBtn = document.createElement('button');
+  doneBtn.type = 'button';
+  doneBtn.className = 'tk-cook-done';
+  doneBtn.textContent = 'Done';
+  nav.appendChild(prevBtn);
+  nav.appendChild(nextBtn);
+  nav.appendChild(doneBtn);
+  panel.appendChild(closeBtn);
+  panel.appendChild(countEl);
+  panel.appendChild(stepEl);
+  panel.appendChild(nav);
+  overlay.appendChild(panel);
+  document.body.appendChild(overlay);
+
+  var cookSteps = [];
+  var cookIndex = 0;
+  function renderCook() {
+    countEl.textContent = 'Step ' + (cookIndex + 1) + ' of ' + cookSteps.length;
+    stepEl.textContent = cookSteps[cookIndex];
+    prevBtn.disabled = cookIndex === 0;
+    nextBtn.textContent = cookIndex === cookSteps.length - 1 ? 'Done \u2713' : 'Next \u2192';
+  }
+  function closeCooking() { overlay.style.display = 'none'; }
+  function openCooking(article) {
+    var items = article.querySelectorAll('.steps li');
+    if (!items.length) return;
+    cookSteps = Array.prototype.slice.call(items).map(function (li) { return li.textContent.trim().replace(/\s+/g, ' '); });
+    cookIndex = 0;
+    renderCook();
+    overlay.style.display = 'flex';
+  }
+  prevBtn.addEventListener('click', function () { if (cookIndex > 0) { cookIndex -= 1; renderCook(); } });
+  nextBtn.addEventListener('click', function () {
+    if (cookIndex < cookSteps.length - 1) { cookIndex += 1; renderCook(); }
+    else closeCooking();
+  });
+  doneBtn.addEventListener('click', closeCooking);
+  closeBtn.addEventListener('click', closeCooking);
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) closeCooking(); });
+  document.addEventListener('keydown', function (e) {
+    if (overlay.style.display !== 'flex') return;
+    if (e.key === 'Escape') closeCooking();
+    else if (e.key === 'ArrowRight') nextBtn.click();
+    else if (e.key === 'ArrowLeft') prevBtn.click();
+  });
+  window.addEventListener('beforeprint', closeCooking);
+})();
+
+</script>
+<!-- tk-timer v1 -->
+<style>
+.tk-timer{position:fixed;right:16px;bottom:76px;z-index:9999;background:#fffdf8;color:#282017;border:2px solid var(--mustard,#e2a72e);border-radius:16px;padding:10px 12px;font:inherit;box-shadow:0 8px 24px rgba(0,0,0,.25);text-align:center;min-width:176px}
+.tk-timer-title{font-weight:700;font-size:.85rem;margin:0 0 6px;color:var(--tomato,#b63c24)}
+.tk-timer-display{font-size:1.6rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1;margin:0 0 8px}
+.tk-timer-row{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:0 0 6px}
+.tk-timer-row:last-of-type{margin-bottom:0}
+.tk-timer button{font:inherit;cursor:pointer;border:2px solid #d9cebe;background:#fffdf8;color:#282017;border-radius:999px;padding:4px 11px;font-weight:700;font-size:.85rem}
+.tk-timer button:hover{background:#b63c24;border-color:#b63c24;color:#fff}
+.tk-timer-msg{display:none;font-weight:700;color:#b63c24;margin:8px 0 0;animation:tkblink 1s steps(2,start) infinite}
+@keyframes tkblink{to{visibility:hidden}}
+</style>
+<div class="tk-timer" id="tk-timer">
+<p class="tk-timer-title">&#9201; Kitchen timer</p>
+<p class="tk-timer-display" id="tk-timer-display">00:00</p>
+<div class="tk-timer-row">
+<button type="button" data-tk-min="5">5 min</button>
+<button type="button" data-tk-min="10">10 min</button>
+<button type="button" data-tk-min="15">15 min</button>
+<button type="button" data-tk-min="20">20 min</button>
+</div>
+<div class="tk-timer-row">
+<button type="button" id="tk-timer-toggle">Start</button>
+<button type="button" id="tk-timer-reset">Reset</button>
+</div>
+<p class="tk-timer-msg" id="tk-timer-msg">Time's up!</p>
+</div>
+<script>
+(function(){
+var display=document.getElementById('tk-timer-display'),
+toggle=document.getElementById('tk-timer-toggle'),
+reset=document.getElementById('tk-timer-reset'),
+msg=document.getElementById('tk-timer-msg'),
+box=document.getElementById('tk-timer'),
+remaining=0,endAt=0,timerId=null,running=false,actx=null;
+function fmt(s){var m=Math.floor(s/60),r=s%60;return (m<10?'0':'')+m+':'+(r<10?'0':'')+r;}
+function show(){display.textContent=fmt(remaining);}
+function beep(){
+  try{
+    if(!actx) actx=new (window.AudioContext||window.webkitAudioContext)();
+    if(actx.state==='suspended') actx.resume();
+    var t=actx.currentTime;
+    for(var k=0;k<3;k++){
+      var o=actx.createOscillator(),g=actx.createGain();
+      o.type='sine';o.frequency.value=880;
+      g.gain.setValueAtTime(0.0001,t+k*0.35);
+      g.gain.exponentialRampToValueAtTime(0.25,t+k*0.35+0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001,t+k*0.35+0.25);
+      o.connect(g);g.connect(actx.destination);
+      o.start(t+k*0.35);o.stop(t+k*0.35+0.3);
+    }
+  }catch(e){}
+}
+function stopTick(){if(timerId){clearInterval(timerId);timerId=null;}running=false;toggle.textContent='Start';}
+function finish(){remaining=0;show();stopTick();msg.style.display='block';beep();}
+function tick(){
+  remaining=Math.max(0,Math.round((endAt-Date.now())/1000));
+  show();
+  if(remaining<=0) finish();
+}
+toggle.addEventListener('click',function(){
+  if(running){stopTick();return;}
+  if(remaining<=0) return;
+  msg.style.display='none';
+  endAt=Date.now()+remaining*1000;
+  running=true;toggle.textContent='Pause';
+  timerId=setInterval(tick,250);
+});
+reset.addEventListener('click',function(){stopTick();remaining=0;show();msg.style.display='none';});
+box.addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('[data-tk-min]'):null;
+  if(!b) return;
+  stopTick();remaining=parseInt(b.getAttribute('data-tk-min'),10)*60;show();msg.style.display='none';
+});
+show();
+})();
+</script>
+<!-- tk-grocery v1 -->
+<style>
+.tk-grocery-overlay{position:fixed;inset:0;z-index:10000;background:rgba(20,14,8,.55);display:flex;align-items:center;justify-content:center;padding:18px}
+.tk-grocery-overlay[hidden]{display:none}
+.tk-grocery-panel{background:#fffdf8;color:#282017;border:2px solid var(--mustard,#e2a72e);border-radius:16px;box-shadow:0 18px 45px rgba(0,0,0,.35);max-width:480px;width:100%;max-height:85vh;overflow:auto;padding:20px 22px;font:inherit}
+.tk-grocery-panel h3{margin:0 0 4px;font-size:1.25rem;color:var(--tomato,#b63c24)}
+.tk-grocery-panel .tk-grocery-sub{margin:0 0 10px;color:#6d6256;font-size:.92rem}
+.tk-grocery-panel ul{list-style:none;margin:0;padding:0}
+.tk-grocery-panel li{padding:8px 0;border-top:1px solid #d9cebe}
+.tk-grocery-panel li:first-child{border-top:0}
+.tk-grocery-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.tk-grocery-row button{font:inherit;cursor:pointer;border:2px solid #d9cebe;background:#fffdf8;color:#282017;border-radius:999px;padding:6px 14px;font-weight:700;font-size:.9rem}
+.tk-grocery-row button:hover{background:#b63c24;border-color:#b63c24;color:#fff}
+.tk-grocery-status{margin:10px 0 0;font-weight:700;color:#b63c24;min-height:1.2em}
+</style>
+<div class="tk-grocery-overlay" id="tk-grocery-overlay" hidden>
+<div class="tk-grocery-panel" role="dialog" aria-modal="true" aria-labelledby="tk-grocery-title">
+<h3 id="tk-grocery-title">Shopping list</h3>
+<p class="tk-grocery-sub" id="tk-grocery-sub"></p>
+<ul id="tk-grocery-list"></ul>
+<div class="tk-grocery-row">
+<button type="button" id="tk-grocery-copy">Copy list</button>
+<button type="button" id="tk-grocery-print">Print list</button>
+<button type="button" id="tk-grocery-close">Close</button>
+</div>
+<p class="tk-grocery-status" id="tk-grocery-status" role="status" aria-live="polite"></p>
+</div>
+</div>
+<script>
+(function(){
+var row=document.querySelector('.copy-row');
+var overlay=document.getElementById('tk-grocery-overlay');
+if(!row||!overlay) return;
+var listEl=document.getElementById('tk-grocery-list'),
+sub=document.getElementById('tk-grocery-sub'),
+status=document.getElementById('tk-grocery-status'),
+items=[];
+function recipeTitle(){
+  var h=document.querySelector('article h2')||document.querySelector('h2');
+  return h?h.textContent.trim():'Recipe';
+}
+function collect(){
+  items=[];
+  document.querySelectorAll('.ingredients li:not(.ingredient-group)').forEach(function(li){
+    var t=li.textContent.trim().replace(/\s+/g,' ');
+    if(t) items.push(t);
+  });
+  return items;
+}
+var btn=document.createElement('button');
+btn.type='button';
+btn.className='print-button';
+btn.textContent='\uD83D\uDED2 Shopping list';
+btn.addEventListener('click',function(){
+  collect();
+  document.getElementById('tk-grocery-title').textContent='Shopping list';
+  sub.textContent=recipeTitle()+' \u2014 '+items.length+' things to grab.';
+  listEl.innerHTML='';
+  items.forEach(function(t){
+    var li=document.createElement('li');
+    li.textContent='\u2610 '+t;
+    listEl.appendChild(li);
+  });
+  status.textContent='';
+  overlay.hidden=false;
+});
+row.insertBefore(btn,row.querySelector('.copy-status'));
+function close(){overlay.hidden=true;}
+document.getElementById('tk-grocery-close').addEventListener('click',close);
+overlay.addEventListener('click',function(e){if(e.target===overlay) close();});
+document.getElementById('tk-grocery-copy').addEventListener('click',function(){
+  var text='Shopping list \u2014 '+recipeTitle()+'\n\n'+items.map(function(t){return '- '+t;}).join('\n');
+  function done(){status.textContent='Copied! Paste it anywhere.';}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,function(){fallback();});
+  } else { fallback(); }
+  function fallback(){
+    var ta=document.createElement('textarea');
+    ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done();}
+    catch(e){status.textContent='Copy did not work \u2014 you can still print the list.';}
+    document.body.removeChild(ta);
+  }
+});
+document.getElementById('tk-grocery-print').addEventListener('click',function(){
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  var w=window.open('','_blank');
+  if(!w){status.textContent='Print window was blocked \u2014 you can still copy the list.';return;}
+  var lis=items.map(function(t){return '<li style="padding:6px 0;border-bottom:1px solid #ccc">\u2610 '+esc(t)+'</li>';}).join('');
+  w.document.write('<!DOCTYPE html><html><head><title>Shopping list</title></head><body style="font-family:Georgia,serif;max-width:560px;margin:24px auto;padding:0 16px"><h1 style="font-size:1.4rem">Shopping list</h1><p>'+esc(recipeTitle())+'</p><ul style="list-style:none;padding:0">'+lis+'</ul></body></html>');
+  w.document.close();
+  w.focus();
+  w.print();
+});
+})();
+</script>
+<!-- tk-music v2 -->
+<style>.tk-music-btn{position:fixed;right:16px;bottom:16px;z-index:9999;background:var(--tomato,#b63c24);color:#fff;border:2px solid var(--mustard,#e2a72e);border-radius:999px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.25)}.tk-music-btn:focus-visible{outline:3px solid var(--mustard,#e2a72e);outline-offset:3px}</style>
+<button type="button" class="tk-music-btn" id="tk-music-btn" aria-pressed="false">&#9835; Play music</button>
+<audio id="tk-music-audio" preload="none"></audio>
+<script>(function(){var b=document.getElementById('tk-music-btn'),a=document.getElementById('tk-music-audio');var tracks=['../music/gentle.mp3','../music/gentle2.mp3','../music/gentle3.mp3','../music/gentle4.mp3','../music/gentle5.mp3','../music/gentle6.mp3','../music/gentle7.mp3','../music/gentle8.mp3','../music/gentle9.mp3','../music/gentle10.mp3','../music/gentle11.mp3','../music/gentle12.mp3','../music/gentle13.mp3','../music/gentle14.mp3','../music/gentle15.mp3','../music/gentle16.mp3','../music/gentle17.mp3','../music/gentle18.mp3','../music/gentle19.mp3','../music/gentle20.mp3','../music/gentle21.mp3','../music/gentle22.mp3','../music/gentle23.mp3','../music/gentle24.mp3','../music/gentle25.mp3','../music/gentle26.mp3','../music/gentle27.mp3','../music/gentle28.mp3','../music/gentle29.mp3','../music/gentle30.mp3','../music/gentle31.mp3','../music/gentle32.mp3','../music/gentle33.mp3','../music/gentle34.mp3','../music/gentle35.mp3','../music/gentle36.mp3','../music/gentle37.mp3','../music/gentle38.mp3','../music/gentle39.mp3','../music/gentle40.mp3','../music/gentle41.mp3','../music/gentle42.mp3','../music/gentle43.mp3','../music/gentle44.mp3','../music/gentle45.mp3','../music/gentle46.mp3','../music/gentle47.mp3','../music/gentle48.mp3','../music/gentle49.mp3','../music/gentle50.mp3'];var i=0;a.volume=0.4;a.src=tracks[0];a.addEventListener('ended',function(){i=(i+1)%tracks.length;a.src=tracks[i];a.play();});b.addEventListener('click',function(){if(a.paused){a.play();b.innerHTML='&#10073;&#10073; Pause music';b.setAttribute('aria-pressed','true');}else{a.pause();b.innerHTML='&#9835; Play music';b.setAttribute('aria-pressed','false');}});})();</script>
+</body>
+</html>
